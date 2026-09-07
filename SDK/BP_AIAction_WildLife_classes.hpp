@@ -11,12 +11,12 @@
 #include "Basic.hpp"
 
 #include "BP_AIAction_CanCombatBase_classes.hpp"
+#include "EWildPalAIMoveMode_structs.hpp"
 #include "Engine_structs.hpp"
 #include "EWildPalAIRestType_structs.hpp"
+#include "Pal_structs.hpp"
 #include "AIModule_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "EWildPalAIMoveMode_structs.hpp"
-#include "Pal_structs.hpp"
 
 
 namespace SDK
@@ -69,8 +69,6 @@ public:
 	void ActionFinished(class APawn* ControlledPawn, EPawnActionResult WithResult);
 	void ActionPause(class APawn* ControlledPawn);
 	void ActionPostTick(class APawn* ControlledPawn, float DeltaSeconds);
-	void ActionResume(class APawn* ControlledPawn);
-	void ActionStart(class APawn* ControlledPawn);
 	void ActionTick(class APawn* ControlledPawn, float DeltaSeconds);
 	void CancelAsyncFollowMoveIfAny();
 	void ChangeNextMovePosition(double Radius, const struct FVector& CenterPos);
@@ -87,7 +85,6 @@ public:
 	void MoveAndAction(EPalActionType action);
 	void OnFail_B707D59048A2C3D7CD1D13834143E5F8(EPathFollowingResult MovementResult);
 	void OnFail_D878AC8F4430A5C3183029AD1B4F53CF(EPathFollowingResult MovementResult);
-	void OnSightCheckAsyncCompleted(bool bIncludedPlayer, bool bIncludedAliveNPC, bool bIncludedEdibleDeadNPC, const TArray<class APalCharacter*>& InSightCharacters);
 	void OnSuccess_B707D59048A2C3D7CD1D13834143E5F8(EPathFollowingResult MovementResult);
 	void OnSuccess_D878AC8F4430A5C3183029AD1B4F53CF(EPathFollowingResult MovementResult);
 	void PlayNightSleep();
@@ -96,9 +93,12 @@ public:
 	void RestModeUpdate(bool Nest);
 	void RestModeWalk();
 	void SetDrinkWaterFlag();
-	void SoundEvent(const struct FVector& EmitLocation);
 	void StateUpdate();
 	void カスタムイベント_Stack();
+	void ActionResume(class APawn* ControlledPawn);
+	void ActionStart(class APawn* ControlledPawn);
+	void OnSightCheckAsyncCompleted(bool bIncludedPlayer, bool bIncludedAliveNPC, bool bIncludedEdibleDeadNPC, const TArray<class APalCharacter*>& InSightCharacters);
+	void SoundEvent(const struct FVector& EmitLocation);
 
 public:
 	static class UClass* StaticClass()

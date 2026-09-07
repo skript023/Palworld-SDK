@@ -95,6 +95,17 @@ public:
 };
 DUMPER7_ASSERTS_BP_HomingMissile_C_OnDestroy;
 
+// Function BP_HomingMissile.BP_HomingMissile_C.SetAttackTarget
+// 0x0018 (0x0018 - 0x0000)
+struct BP_HomingMissile_C_SetAttackTarget final
+{
+public:
+	class APalCharacter*                          Target;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UPalSkeletalMeshComponent*              CallFunc_GetMainMesh_ReturnValue;                  // 0x0008(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_HomingMissile_C_SetAttackTarget;
+
 // Function BP_HomingMissile.BP_HomingMissile_C.OnHitToActor
 // 0x0100 (0x0100 - 0x0000)
 struct BP_HomingMissile_C_OnHitToActor final
@@ -106,17 +117,6 @@ public:
 	struct FHitResult                             Hit;                                               // 0x0018(0x00E8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_BP_HomingMissile_C_OnHitToActor;
-
-// Function BP_HomingMissile.BP_HomingMissile_C.SetAttackTarget
-// 0x0018 (0x0018 - 0x0000)
-struct BP_HomingMissile_C_SetAttackTarget final
-{
-public:
-	class APalCharacter*                          Target;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UPalSkeletalMeshComponent*              CallFunc_GetMainMesh_ReturnValue;                  // 0x0008(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_HomingMissile_C_SetAttackTarget;
 
 }
 

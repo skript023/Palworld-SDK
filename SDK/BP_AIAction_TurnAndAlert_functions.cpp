@@ -79,46 +79,6 @@ void UBP_AIAction_TurnAndAlert_C::ActionPause(class APawn* ControlledPawn)
 }
 
 
-// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionResume
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UBP_AIAction_TurnAndAlert_C::ActionResume(class APawn* ControlledPawn)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_TurnAndAlert_C", "ActionResume");
-
-	Params::BP_AIAction_TurnAndAlert_C_ActionResume Parms{};
-
-	Parms.ControlledPawn = ControlledPawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionStart
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UBP_AIAction_TurnAndAlert_C::ActionStart(class APawn* ControlledPawn)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_TurnAndAlert_C", "ActionStart");
-
-	Params::BP_AIAction_TurnAndAlert_C_ActionStart Parms{};
-
-	Parms.ControlledPawn = ControlledPawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.CancelEncountAction
 // (Public, BlueprintCallable, BlueprintEvent)
 
@@ -282,6 +242,46 @@ void UBP_AIAction_TurnAndAlert_C::TurnAndEncount()
 		Func = Class->GetFunction("BP_AIAction_TurnAndAlert_C", "TurnAndEncount");
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionResume
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UBP_AIAction_TurnAndAlert_C::ActionResume(class APawn* ControlledPawn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_TurnAndAlert_C", "ActionResume");
+
+	Params::BP_AIAction_TurnAndAlert_C_ActionResume Parms{};
+
+	Parms.ControlledPawn = ControlledPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionStart
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UBP_AIAction_TurnAndAlert_C::ActionStart(class APawn* ControlledPawn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_TurnAndAlert_C", "ActionStart");
+
+	Params::BP_AIAction_TurnAndAlert_C_ActionStart Parms{};
+
+	Parms.ControlledPawn = ControlledPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 }

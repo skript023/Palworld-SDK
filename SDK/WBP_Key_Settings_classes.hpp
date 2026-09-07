@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "Pal_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "Pal_structs.hpp"
 #include "CommonInput_structs.hpp"
 #include "UMG_classes.hpp"
 
@@ -57,27 +57,27 @@ public:
 	TMap<class FName, class FName>                MultiKeyMap;                                       // 0x0658(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
 
 public:
-	void ApplySettings();
-	void Construct();
-	void ExecuteUbergraph_WBP_Key_Settings(int32 EntryPoint);
-	void Get_Actions_By_Key(const struct FKey& Key, ECommonInputType InputType, TArray<struct FPalKeyAction>* KeyActions);
-	void Get_Conflict_Actions(const struct FPalKeyAction& CheckingAction, EPalKeyConfigCategory FilterType, TArray<struct FPalKeyAction>* KeyActions);
-	void Get_UI_Conflict_Actions(const class FName& CheckingAction, EPalKeyConfigCategory FilterType, TArray<class FName>* KeyActions);
-	void GetDesiredFocusTarget(class UWidget** Target);
-	void GetKeybyAction(const struct FPalKeyAction& PalKeyAction, EPalKeyConfigCategory FilterType, struct FKey* Key);
-	bool IsSetableAction(const struct FPalKeyAction& Key, ECommonInputType InputType);
-	void Key_Conflict_Check(EPalKeyConfigCategory FilterType);
-	void Multi_Key_Setting(const TMap<class FName, struct FPalKeyConfigKeys>& TargetMap, const class FName& ActionName, const struct FPalKeyConfigKeys& Key);
-	void On_Action_Key_Changed(class FName ActionName, const struct FKey& NewKey, EPalKeyConfigCategory InputType, EPalKeyConfigAxisFilterType AxisType);
-	void On_Key_Config_Changing(class FName KeyName, ECommonInputType InputType, EPalKeyConfigAxisFilterType AxisType);
-	void On_UI_Action_Key_Changed(class FName ActionName, const struct FKey& NewKey, EPalKeyConfigCategory InputType, EPalKeyConfigAxisFilterType AxisType);
-	void On_UI_Key_Config_Changing(class FName KeyName, ECommonInputType InputType, EPalKeyConfigAxisFilterType AxisType);
-	void OnInitialized();
-	struct FEventReply OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent);
-	void SetDefault();
-	void SwitchPanel(int32 Index_0);
-	void SwitchTab(bool Next);
 	void UI_Key_Conflict_Check(EPalKeyConfigCategory FilterType);
+	void SwitchTab(bool Next);
+	void SwitchPanel(int32 Index_0);
+	void SetDefault();
+	struct FEventReply OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent);
+	void OnInitialized();
+	void On_UI_Key_Config_Changing(class FName KeyName, ECommonInputType InputType, EPalKeyConfigAxisFilterType AxisType);
+	void On_UI_Action_Key_Changed(class FName ActionName, const struct FKey& NewKey, EPalKeyConfigCategory InputType, EPalKeyConfigAxisFilterType AxisType);
+	void On_Key_Config_Changing(class FName KeyName, ECommonInputType InputType, EPalKeyConfigAxisFilterType AxisType);
+	void On_Action_Key_Changed(class FName ActionName, const struct FKey& NewKey, EPalKeyConfigCategory InputType, EPalKeyConfigAxisFilterType AxisType);
+	void Multi_Key_Setting(const TMap<class FName, struct FPalKeyConfigKeys>& TargetMap, const class FName& ActionName, const struct FPalKeyConfigKeys& Key);
+	void Key_Conflict_Check(EPalKeyConfigCategory FilterType);
+	bool IsSetableAction(const struct FPalKeyAction& Key, ECommonInputType InputType);
+	void GetKeybyAction(const struct FPalKeyAction& PalKeyAction, EPalKeyConfigCategory FilterType, struct FKey* Key);
+	void GetDesiredFocusTarget(class UWidget** Target);
+	void Get_UI_Conflict_Actions(const class FName& CheckingAction, EPalKeyConfigCategory FilterType, TArray<class FName>* KeyActions);
+	void Get_Conflict_Actions(const struct FPalKeyAction& CheckingAction, EPalKeyConfigCategory FilterType, TArray<struct FPalKeyAction>* KeyActions);
+	void Get_Actions_By_Key(const struct FKey& Key, ECommonInputType InputType, TArray<struct FPalKeyAction>* KeyActions);
+	void ExecuteUbergraph_WBP_Key_Settings(int32 EntryPoint);
+	void Construct();
+	void ApplySettings();
 
 public:
 	static class UClass* StaticClass()

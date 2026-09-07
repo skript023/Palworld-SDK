@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "BP_AIAction_CanCombatBase_classes.hpp"
 #include "Engine_structs.hpp"
 #include "AIModule_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "BP_AIAction_CanCombatBase_classes.hpp"
 
 
 namespace SDK
@@ -31,12 +31,12 @@ public:
 public:
 	void ActionFinished(class APawn* ControlledPawn, EPawnActionResult WithResult);
 	void ActionPause(class APawn* ControlledPawn);
-	void ActionResume(class APawn* ControlledPawn);
-	void ActionStart(class APawn* ControlledPawn);
 	void ActionTick(class APawn* ControlledPawn, float DeltaSeconds);
 	void ExecuteUbergraph_BP_AIAction_ReturnTerritory_WildPal(int32 EntryPoint);
 	void GetBlackboard(class UBP_PalAIBlackboard_Common_C** AsBP_Pal_AIBlackboard_Common);
 	void GetControllerRef(class APalAIController** PalAIController);
+	void ActionResume(class APawn* ControlledPawn);
+	void ActionStart(class APawn* ControlledPawn);
 
 public:
 	static class UClass* StaticClass()

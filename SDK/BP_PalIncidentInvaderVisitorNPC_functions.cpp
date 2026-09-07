@@ -43,41 +43,6 @@ void UBP_PalIncidentInvaderVisitorNPC_C::CalcFormationOffset(int32 Index_0, int3
 }
 
 
-// Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.EndProc
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UBP_PalIncidentInvaderVisitorNPC_C::EndProc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderVisitorNPC_C", "EndProc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.Get Character Location Type
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// EPalCharacterLocationType*              CharacterLocationType                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UBP_PalIncidentInvaderVisitorNPC_C::Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderVisitorNPC_C", "Get Character Location Type");
-
-	Params::BP_PalIncidentInvaderVisitorNPC_C_Get_Character_Location_Type Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (CharacterLocationType != nullptr)
-		*CharacterLocationType = Parms.CharacterLocationType;
-}
-
-
 // Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.Get Chosen Row Data
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -123,6 +88,55 @@ bool UBP_PalIncidentInvaderVisitorNPC_C::GetInvaderStartPoint(struct FVector* Re
 }
 
 
+// Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.OnLeaderBaseCampArrived
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void UBP_PalIncidentInvaderVisitorNPC_C::OnLeaderBaseCampArrived()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderVisitorNPC_C", "OnLeaderBaseCampArrived");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.EndProc
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UBP_PalIncidentInvaderVisitorNPC_C::EndProc()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderVisitorNPC_C", "EndProc");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.Get Character Location Type
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// EPalCharacterLocationType*              CharacterLocationType                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UBP_PalIncidentInvaderVisitorNPC_C::Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderVisitorNPC_C", "Get Character Location Type");
+
+	Params::BP_PalIncidentInvaderVisitorNPC_C_Get_Character_Location_Type Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (CharacterLocationType != nullptr)
+		*CharacterLocationType = Parms.CharacterLocationType;
+}
+
+
 // Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.IsSquad
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -163,20 +177,6 @@ void UBP_PalIncidentInvaderVisitorNPC_C::OnAllCharacterSpawned(TArray<class APal
 	UObject::ProcessEvent(Func, &Parms);
 
 	MemberController_0 = std::move(Parms.MemberController_0);
-}
-
-
-// Function BP_PalIncidentInvaderVisitorNPC.BP_PalIncidentInvaderVisitorNPC_C.OnLeaderBaseCampArrived
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void UBP_PalIncidentInvaderVisitorNPC_C::OnLeaderBaseCampArrived()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderVisitorNPC_C", "OnLeaderBaseCampArrived");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -37,24 +37,24 @@ public:
 	bool                                          IgnoreFinalizeWhenDestruct;                        // 0x04A0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void AddRotation(const struct FRotator& Rotator);
-	void Construct();
-	void Destruct();
-	void ExecuteUbergraph_WBP_PalMonsterInframeRender(int32 EntryPoint);
-	void Finalize();
-	void GetCaptureCameraActor(class ABP_PalMonsterCaptureSet_C** CameraActor);
-	void Initialize(int32 TextureSize);
-	void Initialize_FreeSize(int32 TextureSizeX, int32 TExtureSizeY);
-	void Initialize_Internal(int32 TextureSizeX, int32 TExtureSizeY);
-	void OnCompleteCapture();
-	void OnTimer_CaptureScene();
-	void PlayNowDisplayingPalCry(class FName EmoStateName);
-	void PlayNowDisplayingPalCryRandom();
-	void RequestCapture(class FName CharacterID);
-	void RequestCaptureSkin(class FName CharacterID, class FName SkinName);
-	void Reset();
-	void ResetRotation();
 	void Tick(const struct FGeometry& MyGeometry, float InDeltaTime);
+	void ResetRotation();
+	void Reset();
+	void RequestCaptureSkin(class FName CharacterID, class FName SkinName);
+	void RequestCapture(class FName CharacterID);
+	void PlayNowDisplayingPalCryRandom();
+	void PlayNowDisplayingPalCry(class FName EmoStateName);
+	void OnTimer_CaptureScene();
+	void OnCompleteCapture();
+	void Initialize_Internal(int32 TextureSizeX, int32 TExtureSizeY);
+	void Initialize_FreeSize(int32 TextureSizeX, int32 TExtureSizeY);
+	void Initialize(int32 TextureSize);
+	void GetCaptureCameraActor(class ABP_PalMonsterCaptureSet_C** CameraActor);
+	void Finalize();
+	void ExecuteUbergraph_WBP_PalMonsterInframeRender(int32 EntryPoint);
+	void Destruct();
+	void Construct();
+	void AddRotation(const struct FRotator& Rotator);
 
 public:
 	static class UClass* StaticClass()

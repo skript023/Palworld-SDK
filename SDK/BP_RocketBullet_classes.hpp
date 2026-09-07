@@ -32,9 +32,9 @@ public:
 	void ExecuteUbergraph_BP_RocketBullet(int32 EntryPoint);
 	void GetExplosionClass(class UClass** ExplosionClass);
 	void OnDestroy(class UPrimitiveComponent* HitComp, class AActor* OtherCharacter, class UPrimitiveComponent* OtherComp, const struct FHitResult& Hit);
-	void OnHitToActor(class UPrimitiveComponent* HitComp, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, const struct FHitResult& Hit);
 	void ReceiveBeginPlay();
 	void ReceiveTick(float DeltaSeconds);
+	void OnHitToActor(class UPrimitiveComponent* HitComp, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, const struct FHitResult& Hit);
 
 public:
 	static class UClass* StaticClass()

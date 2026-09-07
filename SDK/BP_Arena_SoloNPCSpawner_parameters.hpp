@@ -66,7 +66,7 @@ public:
 	class UPalIndividualCharacterHandle*          CallFunc_Array_Get_Item;                           // 0x0880(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0888(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_88C[0x4];                                      // 0x088C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPalInstanceID                         K2Node_CustomEvent_id;                             // 0x0890(0x0030)(HasGetValueTypeHash)
+	struct FPalInstanceID                         K2Node_CustomEvent_ID;                             // 0x0890(0x0030)(HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x08C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_8C1[0x7];                                      // 0x08C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UPalCharacterManager*                   CallFunc_GetCharacterManager_ReturnValue_2;        // 0x08C8(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)

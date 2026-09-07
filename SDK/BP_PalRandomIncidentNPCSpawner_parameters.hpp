@@ -65,7 +65,7 @@ public:
 	struct FPalRandomIncidentSpawnNPCData         K2Node_Event_SpawnData;                            // 0x0078(0x0068)(ConstParm)
 	int32                                         K2Node_Event_SpawnPointIndex;                      // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         K2Node_Event_SpawnPointCount;                      // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPalInstanceID                         K2Node_CustomEvent_id;                             // 0x00E8(0x0030)(HasGetValueTypeHash)
+	struct FPalInstanceID                         K2Node_CustomEvent_ID;                             // 0x00E8(0x0030)(HasGetValueTypeHash)
 	class APalCharacter*                          CallFunc_Get_Character_Character;                  // 0x0118(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class APalCharacter*                          K2Node_CustomEvent_InCharacter;                    // 0x0120(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsInitialized_ReturnValue;                // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

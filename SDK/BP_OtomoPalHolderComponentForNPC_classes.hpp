@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_OtomoPalHolderComponent_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_OtomoPalHolderComponent_classes.hpp"
 
 
 namespace SDK
@@ -27,8 +27,8 @@ public:
 public:
 	bool ActivateCurrentOtomo(const struct FTransform& SpawnTransform);
 	void ExecuteUbergraph_BP_OtomoPalHolderComponentForNPC(int32 EntryPoint);
-	void GetAIClass(class UClass** Class_0);
 	void ReceiveBeginPlay();
+	void GetAIClass(class UClass** Class_0);
 
 public:
 	static class UClass* StaticClass()

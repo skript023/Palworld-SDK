@@ -38,9 +38,9 @@ public:
 	void Construct();
 	void ExecuteUbergraph_WBP_CharaCre_ScrollBoxContent_Hair(int32 EntryPoint);
 	void GetRestoreFocusTarget(class UWidget** Widget);
-	void GetTopFocusTarget(class UWidget** Widget);
 	void OnChangedHairColor(const struct FLinearColor& Color);
 	void OnClosedHairColorSelectWindow(class UPalHUDDispatchParameterBase* Param_0);
+	void GetTopFocusTarget(class UWidget** Widget);
 
 public:
 	static class UClass* StaticClass()

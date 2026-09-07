@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Pal_structs.hpp"
-#include "MultiHitFoliageIndexArrayStruct_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "MultiHitFoliageIndexArrayStruct_structs.hpp"
 #include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
 
@@ -281,6 +281,22 @@ public:
 };
 DUMPER7_ASSERTS_BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetCollision;
 
+// Function BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast.BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C.GetRootLocationZ
+// 0x0050 (0x0050 - 0x0000)
+struct BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetRootLocationZ final
+{
+public:
+	class APalCharacter*                          Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	double                                        LocationZ;                                         // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x0010(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_BreakVector_X;                            // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_BreakVector_Y;                            // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_BreakVector_Z;                            // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_Subtract_DoubleDouble_ReturnValue;        // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	double                                        CallFunc_Subtract_DoubleDouble_B_ImplicitCast;     // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetRootLocationZ;
+
 // Function BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast.BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C.GetEffectType
 // 0x0001 (0x0001 - 0x0000)
 struct BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetEffectType final
@@ -307,22 +323,6 @@ public:
 	EPalElementType                               Element;                                           // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetElement;
-
-// Function BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast.BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C.GetRootLocationZ
-// 0x0050 (0x0050 - 0x0000)
-struct BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetRootLocationZ final
-{
-public:
-	class APalCharacter*                          Character;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	double                                        LocationZ;                                         // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x0010(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_BreakVector_X;                            // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_BreakVector_Y;                            // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_BreakVector_Z;                            // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_Subtract_DoubleDouble_ReturnValue;        // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	double                                        CallFunc_Subtract_DoubleDouble_B_ImplicitCast;     // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetRootLocationZ;
 
 // Function BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast.BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C.GetWeaponAttackType
 // 0x0001 (0x0001 - 0x0000)

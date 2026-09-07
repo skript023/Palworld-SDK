@@ -30,17 +30,17 @@ public:
 	class APalInvaderInfo*                        NewVar;                                            // 0x04E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void EndProc();
 	void ExecuteUbergraph_BP_PalIncidentInvaderEnemy(int32 EntryPoint);
-	void Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType);
 	bool GetInvaderStartPoint(struct FVector* Result);
+	void OnDeadEnemy(const struct FPalDeadInfo& DeadInfo);
+	void OnInvaderArrived();
+	void ReturnToSpawnedPoint();
+	void EndProc();
+	void Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType);
 	void OnAllCharacterSpawned(TArray<class APalAIController*>& MemberController_0);
 	void OnCharacterSpawned(class APalCharacter* SpawnedCharacter);
-	void OnDeadEnemy(const struct FPalDeadInfo& DeadInfo);
 	void OnEndInvade();
-	void OnInvaderArrived();
 	void OnWaveTimeup();
-	void ReturnToSpawnedPoint();
 	void StartProc();
 
 	TArray<class APalPlayerCharacter*> GetAttackerPlayers() const;

@@ -17,74 +17,6 @@
 namespace SDK
 {
 
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.OnDataChanged
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FPalLevelGimmick_AreaBarrier_ViewModel&InViewModel                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-
-void ABP_LevelGimmick_AreaBarrier_C::OnDataChanged(const struct FPalLevelGimmick_AreaBarrier_ViewModel& InViewModel)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "OnDataChanged");
-
-	Params::BP_LevelGimmick_AreaBarrier_C_OnDataChanged Parms{};
-
-	Parms.InViewModel = std::move(InViewModel);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.ExecuteUbergraph_BP_LevelGimmick_AreaBarrier
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_LevelGimmick_AreaBarrier_C::ExecuteUbergraph_BP_LevelGimmick_AreaBarrier(int32 EntryPoint)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "ExecuteUbergraph_BP_LevelGimmick_AreaBarrier");
-
-	Params::BP_LevelGimmick_AreaBarrier_C_ExecuteUbergraph_BP_LevelGimmick_AreaBarrier Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraReset
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_LevelGimmick_AreaBarrier_C::DebugNiagaraReset()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "DebugNiagaraReset");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraFadeOut
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void ABP_LevelGimmick_AreaBarrier_C::DebugNiagaraFadeOut()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "DebugNiagaraFadeOut");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.UpdateView
 // (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -206,6 +138,74 @@ void ABP_LevelGimmick_AreaBarrier_C::ReceiveBeginPlay()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "ReceiveBeginPlay");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.OnDataChanged
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FPalLevelGimmick_AreaBarrier_ViewModel&InViewModel                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+
+void ABP_LevelGimmick_AreaBarrier_C::OnDataChanged(const struct FPalLevelGimmick_AreaBarrier_ViewModel& InViewModel)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "OnDataChanged");
+
+	Params::BP_LevelGimmick_AreaBarrier_C_OnDataChanged Parms{};
+
+	Parms.InViewModel = std::move(InViewModel);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.ExecuteUbergraph_BP_LevelGimmick_AreaBarrier
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_LevelGimmick_AreaBarrier_C::ExecuteUbergraph_BP_LevelGimmick_AreaBarrier(int32 EntryPoint)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "ExecuteUbergraph_BP_LevelGimmick_AreaBarrier");
+
+	Params::BP_LevelGimmick_AreaBarrier_C_ExecuteUbergraph_BP_LevelGimmick_AreaBarrier Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraReset
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LevelGimmick_AreaBarrier_C::DebugNiagaraReset()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "DebugNiagaraReset");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraFadeOut
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void ABP_LevelGimmick_AreaBarrier_C::DebugNiagaraFadeOut()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_LevelGimmick_AreaBarrier_C", "DebugNiagaraFadeOut");
 
 	UObject::ProcessEvent(Func, nullptr);
 }

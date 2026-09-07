@@ -17,20 +17,6 @@
 namespace SDK
 {
 
-// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.EndProc
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UBP_PalIncidentInvaderEnemy_C::EndProc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "EndProc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.ExecuteUbergraph_BP_PalIncidentInvaderEnemy
 // (Final, UbergraphFunction)
 // Parameters:
@@ -48,27 +34,6 @@ void UBP_PalIncidentInvaderEnemy_C::ExecuteUbergraph_BP_PalIncidentInvaderEnemy(
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.Get Character Location Type
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// EPalCharacterLocationType*              CharacterLocationType                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UBP_PalIncidentInvaderEnemy_C::Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "Get Character Location Type");
-
-	Params::BP_PalIncidentInvaderEnemy_C_Get_Character_Location_Type Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (CharacterLocationType != nullptr)
-		*CharacterLocationType = Parms.CharacterLocationType;
 }
 
 
@@ -93,6 +58,89 @@ bool UBP_PalIncidentInvaderEnemy_C::GetInvaderStartPoint(struct FVector* Result)
 		*Result = std::move(Parms.Result);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.OnDeadEnemy
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FPalDeadInfo&              DeadInfo                                               (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void UBP_PalIncidentInvaderEnemy_C::OnDeadEnemy(const struct FPalDeadInfo& DeadInfo)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "OnDeadEnemy");
+
+	Params::BP_PalIncidentInvaderEnemy_C_OnDeadEnemy Parms{};
+
+	Parms.DeadInfo = std::move(DeadInfo);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.OnInvaderArrived
+// (Event, Protected, BlueprintCallable, BlueprintEvent)
+
+void UBP_PalIncidentInvaderEnemy_C::OnInvaderArrived()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "OnInvaderArrived");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.ReturnToSpawnedPoint
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UBP_PalIncidentInvaderEnemy_C::ReturnToSpawnedPoint()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "ReturnToSpawnedPoint");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.EndProc
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UBP_PalIncidentInvaderEnemy_C::EndProc()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "EndProc");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.Get Character Location Type
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// EPalCharacterLocationType*              CharacterLocationType                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UBP_PalIncidentInvaderEnemy_C::Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "Get Character Location Type");
+
+	Params::BP_PalIncidentInvaderEnemy_C_Get_Character_Location_Type Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (CharacterLocationType != nullptr)
+		*CharacterLocationType = Parms.CharacterLocationType;
 }
 
 
@@ -138,26 +186,6 @@ void UBP_PalIncidentInvaderEnemy_C::OnCharacterSpawned(class APalCharacter* Spaw
 }
 
 
-// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.OnDeadEnemy
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FPalDeadInfo&              DeadInfo                                               (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void UBP_PalIncidentInvaderEnemy_C::OnDeadEnemy(const struct FPalDeadInfo& DeadInfo)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "OnDeadEnemy");
-
-	Params::BP_PalIncidentInvaderEnemy_C_OnDeadEnemy Parms{};
-
-	Parms.DeadInfo = std::move(DeadInfo);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.OnEndInvade
 // (Event, Protected, BlueprintCallable, BlueprintEvent)
 
@@ -172,20 +200,6 @@ void UBP_PalIncidentInvaderEnemy_C::OnEndInvade()
 }
 
 
-// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.OnInvaderArrived
-// (Event, Protected, BlueprintCallable, BlueprintEvent)
-
-void UBP_PalIncidentInvaderEnemy_C::OnInvaderArrived()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "OnInvaderArrived");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.OnWaveTimeup
 // (Event, Protected, BlueprintCallable, BlueprintEvent)
 
@@ -195,20 +209,6 @@ void UBP_PalIncidentInvaderEnemy_C::OnWaveTimeup()
 
 	if (Func == nullptr)
 		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "OnWaveTimeup");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_PalIncidentInvaderEnemy.BP_PalIncidentInvaderEnemy_C.ReturnToSpawnedPoint
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UBP_PalIncidentInvaderEnemy_C::ReturnToSpawnedPoint()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PalIncidentInvaderEnemy_C", "ReturnToSpawnedPoint");
 
 	UObject::ProcessEvent(Func, nullptr);
 }

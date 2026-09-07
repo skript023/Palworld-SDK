@@ -92,6 +92,26 @@ void UWBP_CharaCre_ScrollBoxContent_Preset_C::GetRestoreFocusTarget(class UWidge
 }
 
 
+// Function WBP_CharaCre_ScrollBoxContent_Preset.WBP_CharaCre_ScrollBoxContent_Preset_C.OnClickedPresetButton_Internal
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWBP_CharaCre_PresetButton_C*     Widget                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_CharaCre_ScrollBoxContent_Preset_C::OnClickedPresetButton_Internal(class UWBP_CharaCre_PresetButton_C* Widget)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_CharaCre_ScrollBoxContent_Preset_C", "OnClickedPresetButton_Internal");
+
+	Params::WBP_CharaCre_ScrollBoxContent_Preset_C_OnClickedPresetButton_Internal Parms{};
+
+	Parms.Widget = Widget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_CharaCre_ScrollBoxContent_Preset.WBP_CharaCre_ScrollBoxContent_Preset_C.GetTopFocusTarget
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -110,26 +130,6 @@ void UWBP_CharaCre_ScrollBoxContent_Preset_C::GetTopFocusTarget(class UWidget** 
 
 	if (Widget != nullptr)
 		*Widget = Parms.Widget;
-}
-
-
-// Function WBP_CharaCre_ScrollBoxContent_Preset.WBP_CharaCre_ScrollBoxContent_Preset_C.OnClickedPresetButton_Internal
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWBP_CharaCre_PresetButton_C*     Widget                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_CharaCre_ScrollBoxContent_Preset_C::OnClickedPresetButton_Internal(class UWBP_CharaCre_PresetButton_C* Widget)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_CharaCre_ScrollBoxContent_Preset_C", "OnClickedPresetButton_Internal");
-
-	Params::WBP_CharaCre_ScrollBoxContent_Preset_C_OnClickedPresetButton_Internal Parms{};
-
-	Parms.Widget = Widget;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 }

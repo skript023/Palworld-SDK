@@ -73,26 +73,6 @@ void ABP_SkillEffect_Baphomet_Dark_PartnerSkill_C::ExecuteUbergraph_BP_SkillEffe
 }
 
 
-// Function BP_SkillEffect_Baphomet_Dark_PartnerSkill.BP_SkillEffect_Baphomet_Dark_PartnerSkill_C.FadeOutEffect
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// double                                  DeltaSecond                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_SkillEffect_Baphomet_Dark_PartnerSkill_C::FadeOutEffect(double DeltaSecond)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_SkillEffect_Baphomet_Dark_PartnerSkill_C", "FadeOutEffect");
-
-	Params::BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_FadeOutEffect Parms{};
-
-	Parms.DeltaSecond = DeltaSecond;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_SkillEffect_Baphomet_Dark_PartnerSkill.BP_SkillEffect_Baphomet_Dark_PartnerSkill_C.ProcessDamage
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -166,6 +146,26 @@ void ABP_SkillEffect_Baphomet_Dark_PartnerSkill_C::SetParam(double Hp, double Ti
 
 	Parms.Hp = Hp;
 	Parms.Time = Time;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_SkillEffect_Baphomet_Dark_PartnerSkill.BP_SkillEffect_Baphomet_Dark_PartnerSkill_C.FadeOutEffect
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// double                                  DeltaSecond                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SkillEffect_Baphomet_Dark_PartnerSkill_C::FadeOutEffect(double DeltaSecond)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_SkillEffect_Baphomet_Dark_PartnerSkill_C", "FadeOutEffect");
+
+	Params::BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_FadeOutEffect Parms{};
+
+	Parms.DeltaSecond = DeltaSecond;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

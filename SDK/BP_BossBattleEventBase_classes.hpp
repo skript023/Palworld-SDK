@@ -19,7 +19,7 @@ namespace SDK
 
 // BlueprintGeneratedClass BP_BossBattleEventBase.BP_BossBattleEventBase_C
 // 0x0018 (0x02D8 - 0x02C0)
-class ABP_BossBattleEventBase_C : public APalBossBattleEventBase
+class ABP_BossBattleEventBase_C final : public APalBossBattleEventBase
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)

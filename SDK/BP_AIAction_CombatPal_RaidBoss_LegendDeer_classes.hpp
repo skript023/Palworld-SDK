@@ -12,8 +12,8 @@
 
 #include "Engine_structs.hpp"
 #include "ENum_Raid_LegendDeer_CombatPhase_structs.hpp"
-#include "Pal_structs.hpp"
 #include "BP_AIAction_CombatPal_RaidBoss_classes.hpp"
+#include "Pal_structs.hpp"
 #include "AIModule_structs.hpp"
 
 
@@ -42,6 +42,7 @@ public:
 	void ActionStart(class APawn* ControlledPawn);
 	void ActionTick(class APawn* ControlledPawn, float DeltaSeconds);
 	void BarrierBreak(bool IsRelease);
+	void ChangeNextAction();
 	void CheckWazaMaxRange(bool* InRange, bool* RayPassed);
 	bool CheckWazaMinRange();
 	void ExecuteUbergraph_BP_AIAction_CombatPal_RaidBoss_LegendDeer(int32 EntryPoint);
@@ -50,7 +51,6 @@ public:
 	void OnModeChangeEnd();
 	void OnWeary(bool IsEnd);
 	void Phase_Check();
-	void ChangeNextAction();
 	void OnPlayAction(class UPalActionBase* action);
 	void Play_Warp_Action(TSubclassOf<class UPalActionBase> DirectActionClass, EPalWazaID DirectWaza);
 

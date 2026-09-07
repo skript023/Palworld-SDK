@@ -27,9 +27,9 @@ public:
 
 public:
 	void ExecuteUbergraph_BP_MonsterAIController_YakushimaBoss002_Head(int32 EntryPoint);
-	void GetTargetCampID(struct FGuid* campID);
 	void IsReadyBosses(bool* IsStartBattle);
 	void SetParentController(class ABP_MonsterAIController_YakushimaBoss002_C* ParentController_0);
+	void GetTargetCampID(struct FGuid* campID);
 
 public:
 	static class UClass* StaticClass()

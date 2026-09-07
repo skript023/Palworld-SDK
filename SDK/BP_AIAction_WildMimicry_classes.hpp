@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_AIAction_CanCombatBase_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_AIAction_CanCombatBase_classes.hpp"
 #include "AIModule_structs.hpp"
 
 
@@ -30,10 +30,10 @@ public:
 	void ActionAbort(class APawn* ControlledPawn);
 	void ActionFinished(class APawn* ControlledPawn, EPawnActionResult WithResult);
 	void ActionPause(class APawn* ControlledPawn);
-	void ActionResume(class APawn* ControlledPawn);
-	void ActionStart(class APawn* ControlledPawn);
 	void DelaySetAction(const struct FPalAIActionDynamicParameter& Parameter);
 	void ExecuteUbergraph_BP_AIAction_WildMimicry(int32 EntryPoint);
+	void ActionResume(class APawn* ControlledPawn);
+	void ActionStart(class APawn* ControlledPawn);
 	void Fun_Damage_AIResponse(const struct FPalDamageResult& DamageResult);
 
 public:

@@ -43,11 +43,11 @@ public:
 	void Construct();
 	void ExecuteUbergraph_WBP_CharaCre_ScrollBoxContent_Face(int32 EntryPoint);
 	void GetRestoreFocusTarget(class UWidget** Widget);
-	void GetTopFocusTarget(class UWidget** Widget);
 	void OnChangedBrowColor(const struct FLinearColor& Color);
 	void OnChangedEyeColor(const struct FLinearColor& Color);
 	void OnCloseBrowColorSelectWindow(class UPalHUDDispatchParameterBase* Param_0);
 	void OnClosedEyeColorSelectWindow(class UPalHUDDispatchParameterBase* Param_0);
+	void GetTopFocusTarget(class UWidget** Widget);
 
 public:
 	static class UClass* StaticClass()

@@ -12,9 +12,9 @@
 
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Enum_RadiantPurge_State_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "Pal_structs.hpp"
-#include "Enum_RadiantPurge_State_structs.hpp"
 
 
 namespace SDK::Params

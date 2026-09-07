@@ -78,6 +78,20 @@ void ABP_SkillEffect_PlayerElementStepAttackBase_C::GetCollision(class UPrimitiv
 }
 
 
+// Function BP_SkillEffect_PlayerElementStepAttackBase.BP_SkillEffect_PlayerElementStepAttackBase_C.OnRollingFinishDelegate
+// (BlueprintCallable, BlueprintEvent)
+
+void ABP_SkillEffect_PlayerElementStepAttackBase_C::OnRollingFinishDelegate()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_SkillEffect_PlayerElementStepAttackBase_C", "OnRollingFinishDelegate");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_SkillEffect_PlayerElementStepAttackBase.BP_SkillEffect_PlayerElementStepAttackBase_C.GetWeaponAttackType
 // (Protected, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -96,20 +110,6 @@ void ABP_SkillEffect_PlayerElementStepAttackBase_C::GetWeaponAttackType(EPalAtta
 
 	if (AttackType != nullptr)
 		*AttackType = Parms.AttackType;
-}
-
-
-// Function BP_SkillEffect_PlayerElementStepAttackBase.BP_SkillEffect_PlayerElementStepAttackBase_C.OnRollingFinishDelegate
-// (BlueprintCallable, BlueprintEvent)
-
-void ABP_SkillEffect_PlayerElementStepAttackBase_C::OnRollingFinishDelegate()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_SkillEffect_PlayerElementStepAttackBase_C", "OnRollingFinishDelegate");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

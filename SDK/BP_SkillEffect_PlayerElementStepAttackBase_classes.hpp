@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_PassiveAttackBase_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_PassiveAttackBase_classes.hpp"
 #include "Pal_structs.hpp"
 
 
@@ -31,8 +31,8 @@ public:
 	void ExecuteUbergraph_BP_SkillEffect_PlayerElementStepAttackBase(int32 EntryPoint);
 	void FadeOutEffect(double DeltaSecond);
 	void GetCollision(class UPrimitiveComponent** Collision);
-	void GetWeaponAttackType(EPalAttackType* AttackType);
 	void OnRollingFinishDelegate();
+	void GetWeaponAttackType(EPalAttackType* AttackType);
 	void ReceiveBeginPlay();
 	void ReceiveTick(float DeltaSeconds);
 

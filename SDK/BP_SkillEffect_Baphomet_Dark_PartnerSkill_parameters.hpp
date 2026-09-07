@@ -113,15 +113,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_ExecuteUbergraph_BP_SkillEffect_Baphomet_Dark_PartnerSkill;
 
-// Function BP_SkillEffect_Baphomet_Dark_PartnerSkill.BP_SkillEffect_Baphomet_Dark_PartnerSkill_C.FadeOutEffect
-// 0x0008 (0x0008 - 0x0000)
-struct BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_FadeOutEffect final
-{
-public:
-	double                                        DeltaSecond;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_FadeOutEffect;
-
 // Function BP_SkillEffect_Baphomet_Dark_PartnerSkill.BP_SkillEffect_Baphomet_Dark_PartnerSkill_C.ProcessDamage
 // 0x0108 (0x0108 - 0x0000)
 struct BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_ProcessDamage final
@@ -189,6 +180,15 @@ public:
 	double                                        Time;                                              // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_SetParam;
+
+// Function BP_SkillEffect_Baphomet_Dark_PartnerSkill.BP_SkillEffect_Baphomet_Dark_PartnerSkill_C.FadeOutEffect
+// 0x0008 (0x0008 - 0x0000)
+struct BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_FadeOutEffect final
+{
+public:
+	double                                        DeltaSecond;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_SkillEffect_Baphomet_Dark_PartnerSkill_C_FadeOutEffect;
 
 // Function BP_SkillEffect_Baphomet_Dark_PartnerSkill.BP_SkillEffect_Baphomet_Dark_PartnerSkill_C.ReceiveEndPlay
 // 0x0001 (0x0001 - 0x0000)

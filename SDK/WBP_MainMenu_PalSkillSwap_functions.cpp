@@ -17,49 +17,114 @@
 namespace SDK
 {
 
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_MainMenu_PalSkillSwap_C::Construct()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "Construct");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.Destruct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_MainMenu_PalSkillSwap_C::Destruct()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "Destruct");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.ExecuteUbergraph_WBP_MainMenu_PalSkillSwap
-// (Final, UbergraphFunction, HasDefaults)
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.Setup
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// TArray<EPalWazaID>&                     MasteredSkills                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// TArray<EPalWazaID>&                     EquipedSkills                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
-void UWBP_MainMenu_PalSkillSwap_C::ExecuteUbergraph_WBP_MainMenu_PalSkillSwap(int32 EntryPoint)
+void UWBP_MainMenu_PalSkillSwap_C::Setup(TArray<EPalWazaID>& MasteredSkills, TArray<EPalWazaID>& EquipedSkills)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "ExecuteUbergraph_WBP_MainMenu_PalSkillSwap");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "Setup");
 
-	Params::WBP_MainMenu_PalSkillSwap_C_ExecuteUbergraph_WBP_MainMenu_PalSkillSwap Parms{};
+	Params::WBP_MainMenu_PalSkillSwap_C_Setup Parms{};
 
-	Parms.EntryPoint = EntryPoint;
+	Parms.MasteredSkills = std::move(MasteredSkills);
+	Parms.EquipedSkills = std::move(EquipedSkills);
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	MasteredSkills = std::move(Parms.MasteredSkills);
+	EquipedSkills = std::move(Parms.EquipedSkills);
+}
+
+
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnUnhovered_Internal
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillSwap_C::OnUnhovered_Internal(class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnUnhovered_Internal");
+
+	Params::WBP_MainMenu_PalSkillSwap_C_OnUnhovered_Internal Parms{};
+
+	Parms.SkillWidget = SkillWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnSetup
+// (Event, Protected, BlueprintCallable, BlueprintEvent)
+
+void UWBP_MainMenu_PalSkillSwap_C::OnSetup()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnSetup");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnHovered_Internal
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillSwap_C::OnHovered_Internal(class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnHovered_Internal");
+
+	Params::WBP_MainMenu_PalSkillSwap_C_OnHovered_Internal Parms{};
+
+	Parms.SkillWidget = SkillWidget;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnClosed
+// (Event, Protected, BlueprintCallable, BlueprintEvent)
+
+void UWBP_MainMenu_PalSkillSwap_C::OnClosed()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnClosed");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnClicked_Internal
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillSwap_C::OnClicked_Internal(class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnClicked_Internal");
+
+	Params::WBP_MainMenu_PalSkillSwap_C_OnClicked_Internal Parms{};
+
+	Parms.SkillWidget = SkillWidget;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -90,116 +155,51 @@ struct FEventReply UWBP_MainMenu_PalSkillSwap_C::On_BaseBlack_MouseButtonDown(co
 }
 
 
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnClicked_Internal
-// (Private, BlueprintCallable, BlueprintEvent)
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.ExecuteUbergraph_WBP_MainMenu_PalSkillSwap
+// (Final, UbergraphFunction, HasDefaults)
 // Parameters:
-// class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_MainMenu_PalSkillSwap_C::OnClicked_Internal(class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget)
+void UWBP_MainMenu_PalSkillSwap_C::ExecuteUbergraph_WBP_MainMenu_PalSkillSwap(int32 EntryPoint)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnClicked_Internal");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "ExecuteUbergraph_WBP_MainMenu_PalSkillSwap");
 
-	Params::WBP_MainMenu_PalSkillSwap_C_OnClicked_Internal Parms{};
+	Params::WBP_MainMenu_PalSkillSwap_C_ExecuteUbergraph_WBP_MainMenu_PalSkillSwap Parms{};
 
-	Parms.SkillWidget = SkillWidget;
+	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
 
 
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnClosed
-// (Event, Protected, BlueprintCallable, BlueprintEvent)
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.Destruct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void UWBP_MainMenu_PalSkillSwap_C::OnClosed()
+void UWBP_MainMenu_PalSkillSwap_C::Destruct()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnClosed");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "Destruct");
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnHovered_Internal
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void UWBP_MainMenu_PalSkillSwap_C::OnHovered_Internal(class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget)
+void UWBP_MainMenu_PalSkillSwap_C::Construct()
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnHovered_Internal");
-
-	Params::WBP_MainMenu_PalSkillSwap_C_OnHovered_Internal Parms{};
-
-	Parms.SkillWidget = SkillWidget;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnSetup
-// (Event, Protected, BlueprintCallable, BlueprintEvent)
-
-void UWBP_MainMenu_PalSkillSwap_C::OnSetup()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnSetup");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "Construct");
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.OnUnhovered_Internal
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillSwap_C::OnUnhovered_Internal(class UWBP_MainMenu_Pal_Skill_Active_C* SkillWidget)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "OnUnhovered_Internal");
-
-	Params::WBP_MainMenu_PalSkillSwap_C_OnUnhovered_Internal Parms{};
-
-	Parms.SkillWidget = SkillWidget;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_MainMenu_PalSkillSwap.WBP_MainMenu_PalSkillSwap_C.Setup
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TArray<EPalWazaID>&                     MasteredSkills                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// TArray<EPalWazaID>&                     EquipedSkills                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void UWBP_MainMenu_PalSkillSwap_C::Setup(TArray<EPalWazaID>& MasteredSkills, TArray<EPalWazaID>& EquipedSkills)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillSwap_C", "Setup");
-
-	Params::WBP_MainMenu_PalSkillSwap_C_Setup Parms{};
-
-	Parms.MasteredSkills = std::move(MasteredSkills);
-	Parms.EquipedSkills = std::move(EquipedSkills);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	MasteredSkills = std::move(Parms.MasteredSkills);
-	EquipedSkills = std::move(Parms.EquipedSkills);
 }
 
 

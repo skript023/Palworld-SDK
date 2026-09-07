@@ -272,20 +272,6 @@ void UBP_AIAction_NPC_RelaxBase_C::SetSightSkipFlag()
 }
 
 
-// Function BP_AIAction_NPC_RelaxBase.BP_AIAction_NPC_RelaxBase_C.カスタムイベント_0
-// (BlueprintCallable, BlueprintEvent)
-
-void UBP_AIAction_NPC_RelaxBase_C::カスタムイベント_0()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_NPC_RelaxBase_C", "カスタムイベント_0");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BP_AIAction_NPC_RelaxBase.BP_AIAction_NPC_RelaxBase_C.SoundEvent
 // (Protected, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -303,6 +289,20 @@ void UBP_AIAction_NPC_RelaxBase_C::SoundEvent(const struct FVector& EmitLocation
 	Parms.EmitLocation = std::move(EmitLocation);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AIAction_NPC_RelaxBase.BP_AIAction_NPC_RelaxBase_C.カスタムイベント_0
+// (BlueprintCallable, BlueprintEvent)
+
+void UBP_AIAction_NPC_RelaxBase_C::カスタムイベント_0()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_NPC_RelaxBase_C", "カスタムイベント_0");
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 }

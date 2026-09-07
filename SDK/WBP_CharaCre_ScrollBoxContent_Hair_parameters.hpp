@@ -75,16 +75,6 @@ public:
 };
 DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Hair_C_GetRestoreFocusTarget;
 
-// Function WBP_CharaCre_ScrollBoxContent_Hair.WBP_CharaCre_ScrollBoxContent_Hair_C.GetTopFocusTarget
-// 0x0010 (0x0010 - 0x0000)
-struct WBP_CharaCre_ScrollBoxContent_Hair_C_GetTopFocusTarget final
-{
-public:
-	class UWidget*                                Widget;                                            // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class UWidget*                                CallFunc_GetTopFocusTarget_Widget;                 // 0x0008(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Hair_C_GetTopFocusTarget;
-
 // Function WBP_CharaCre_ScrollBoxContent_Hair.WBP_CharaCre_ScrollBoxContent_Hair_C.OnChangedHairColor
 // 0x0010 (0x0010 - 0x0000)
 struct WBP_CharaCre_ScrollBoxContent_Hair_C_OnChangedHairColor final
@@ -115,6 +105,16 @@ public:
 	float                                         K2Node_MakeStruct_R_ImplicitCast;                  // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Hair_C_OnClosedHairColorSelectWindow;
+
+// Function WBP_CharaCre_ScrollBoxContent_Hair.WBP_CharaCre_ScrollBoxContent_Hair_C.GetTopFocusTarget
+// 0x0010 (0x0010 - 0x0000)
+struct WBP_CharaCre_ScrollBoxContent_Hair_C_GetTopFocusTarget final
+{
+public:
+	class UWidget*                                Widget;                                            // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class UWidget*                                CallFunc_GetTopFocusTarget_Widget;                 // 0x0008(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Hair_C_GetTopFocusTarget;
 
 }
 

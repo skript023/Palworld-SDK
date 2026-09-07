@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "MultiHitFoliageIndexArrayStruct_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "MultiHitFoliageIndexArrayStruct_structs.hpp"
 #include "Pal_structs.hpp"
 #include "Engine_structs.hpp"
 
@@ -332,15 +332,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetCollision;
 
-// Function BP_SkillEffect_DarkFlameFox_PartnerSkill.BP_SkillEffect_DarkFlameFox_PartnerSkill_C.GetElement
-// 0x0001 (0x0001 - 0x0000)
-struct BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetElement final
-{
-public:
-	EPalElementType                               Element;                                           // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetElement;
-
 // Function BP_SkillEffect_DarkFlameFox_PartnerSkill.BP_SkillEffect_DarkFlameFox_PartnerSkill_C.GetRootLocationZ
 // 0x0050 (0x0050 - 0x0000)
 struct BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetRootLocationZ final
@@ -356,6 +347,15 @@ public:
 	double                                        CallFunc_Subtract_DoubleDouble_B_ImplicitCast;     // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetRootLocationZ;
+
+// Function BP_SkillEffect_DarkFlameFox_PartnerSkill.BP_SkillEffect_DarkFlameFox_PartnerSkill_C.GetElement
+// 0x0001 (0x0001 - 0x0000)
+struct BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetElement final
+{
+public:
+	EPalElementType                               Element;                                           // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetElement;
 
 // Function BP_SkillEffect_DarkFlameFox_PartnerSkill.BP_SkillEffect_DarkFlameFox_PartnerSkill_C.ReceiveTick
 // 0x0004 (0x0004 - 0x0000)

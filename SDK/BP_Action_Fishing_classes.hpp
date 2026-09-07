@@ -37,7 +37,7 @@ public:
 	struct FShooterSpringCameraParameter          CameraOffset_Idle;                                 // 0x01B0(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor)
 	struct FShooterSpringCameraParameter          CameraOffset_Hit;                                  // 0x01D8(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor)
 	class ABP_CutsceneMonster_Fishing_C*          CutsceneMonsterActor;                              // 0x0200(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                PreLocation;                                       // 0x0208(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                preLocation;                                       // 0x0208(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsLarge;                                           // 0x0220(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_221[0x7];                                      // 0x0221(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPalFishingCutsceneInfo                CutsceneInfo;                                      // 0x0228(0x00D8)(Edit, BlueprintVisible, DisableEditOnInstance)

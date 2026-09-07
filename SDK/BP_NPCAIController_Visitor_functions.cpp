@@ -148,6 +148,26 @@ void ABP_NPCAIController_Visitor_C::OnCancelInvader()
 }
 
 
+// Function BP_NPCAIController_Visitor.BP_NPCAIController_Visitor_C.OnDead
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class AActor*                     LastAttacker                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void ABP_NPCAIController_Visitor_C::OnDead(const class AActor* LastAttacker)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_NPCAIController_Visitor_C", "OnDead");
+
+	Params::BP_NPCAIController_Visitor_C_OnDead Parms{};
+
+	Parms.LastAttacker = LastAttacker;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_NPCAIController_Visitor.BP_NPCAIController_Visitor_C.OnRecruited
 // (BlueprintCallable, BlueprintEvent)
 
@@ -283,26 +303,6 @@ void ABP_NPCAIController_Visitor_C::StartWaitAction()
 		Func = Class->GetFunction("BP_NPCAIController_Visitor_C", "StartWaitAction");
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_NPCAIController_Visitor.BP_NPCAIController_Visitor_C.OnDead
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class AActor*                     LastAttacker                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void ABP_NPCAIController_Visitor_C::OnDead(const class AActor* LastAttacker)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_NPCAIController_Visitor_C", "OnDead");
-
-	Params::BP_NPCAIController_Visitor_C_OnDead Parms{};
-
-	Parms.LastAttacker = LastAttacker;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 

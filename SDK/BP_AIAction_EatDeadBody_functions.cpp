@@ -59,26 +59,6 @@ void UBP_AIAction_EatDeadBody_C::ActionPause(class APawn* ControlledPawn)
 }
 
 
-// Function BP_AIAction_EatDeadBody.BP_AIAction_EatDeadBody_C.ActionStart
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UBP_AIAction_EatDeadBody_C::ActionStart(class APawn* ControlledPawn)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_EatDeadBody_C", "ActionStart");
-
-	Params::BP_AIAction_EatDeadBody_C_ActionStart Parms{};
-
-	Parms.ControlledPawn = ControlledPawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_AIAction_EatDeadBody.BP_AIAction_EatDeadBody_C.ActionTick
 // (Event, Public, BlueprintEvent)
 // Parameters:
@@ -153,6 +133,26 @@ void UBP_AIAction_EatDeadBody_C::SelfPawn(class AActor** SelfPawn_0)
 
 	if (SelfPawn_0 != nullptr)
 		*SelfPawn_0 = Parms.SelfPawn_0;
+}
+
+
+// Function BP_AIAction_EatDeadBody.BP_AIAction_EatDeadBody_C.ActionStart
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UBP_AIAction_EatDeadBody_C::ActionStart(class APawn* ControlledPawn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_EatDeadBody_C", "ActionStart");
+
+	Params::BP_AIAction_EatDeadBody_C_ActionStart Parms{};
+
+	Parms.ControlledPawn = ControlledPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 }

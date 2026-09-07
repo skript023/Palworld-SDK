@@ -19,7 +19,7 @@ namespace SDK
 
 // BlueprintGeneratedClass BP_Action_Emote_Base.BP_Action_Emote_Base_C
 // 0x0020 (0x0180 - 0x0160)
-class UBP_Action_Emote_Base_C : public UPalActionBase
+class UBP_Action_Emote_Base_C final : public UPalActionBase
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0160(0x0008)(ZeroConstructor, Transient, DuplicateTransient)

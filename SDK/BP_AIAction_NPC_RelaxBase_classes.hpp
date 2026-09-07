@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "BP_AIAction_CanCombatBase_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Pal_structs.hpp"
 #include "AIModule_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "Pal_structs.hpp"
+#include "BP_AIAction_CanCombatBase_classes.hpp"
 
 
 namespace SDK
@@ -61,8 +61,8 @@ public:
 	void PlayDefaultAction();
 	void SelfIsLeader(bool* IsLeader_0);
 	void SetSightSkipFlag();
-	void カスタムイベント_0();
 	void SoundEvent(const struct FVector& EmitLocation);
+	void カスタムイベント_0();
 
 public:
 	static class UClass* StaticClass()

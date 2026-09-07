@@ -182,6 +182,30 @@ void ABP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C::GetCollisi
 }
 
 
+// Function BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast.BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C.GetRootLocationZ
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// class APalCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// double*                                 LocationZ                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C::GetRootLocationZ(class APalCharacter* Character, double* LocationZ)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C", "GetRootLocationZ");
+
+	Params::BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetRootLocationZ Parms{};
+
+	Parms.Character = Character;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (LocationZ != nullptr)
+		*LocationZ = Parms.LocationZ;
+}
+
+
 // Function BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast.BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C.GetEffectType
 // (Protected, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -242,30 +266,6 @@ void ABP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C::GetElement
 
 	if (Element != nullptr)
 		*Element = Parms.Element;
-}
-
-
-// Function BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast.BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C.GetRootLocationZ
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// class APalCharacter*                    Character                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// double*                                 LocationZ                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C::GetRootLocationZ(class APalCharacter* Character, double* LocationZ)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C", "GetRootLocationZ");
-
-	Params::BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast_C_GetRootLocationZ Parms{};
-
-	Parms.Character = Character;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (LocationZ != nullptr)
-		*LocationZ = Parms.LocationZ;
 }
 
 

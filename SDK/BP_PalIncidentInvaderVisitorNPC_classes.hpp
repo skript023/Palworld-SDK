@@ -29,13 +29,13 @@ public:
 
 public:
 	void CalcFormationOffset(int32 Index_0, int32 Row, struct FVector* Offset);
-	void EndProc();
-	void Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType);
 	void Get_Chosen_Row_Data(struct FPalVisitorNPCDatabaseRow* ChosenRowData);
 	bool GetInvaderStartPoint(struct FVector* Result);
+	void OnLeaderBaseCampArrived();
+	void EndProc();
+	void Get_Character_Location_Type(EPalCharacterLocationType* CharacterLocationType);
 	void IsSquad(bool* Result);
 	void OnAllCharacterSpawned(TArray<class APalAIController*>& MemberController_0);
-	void OnLeaderBaseCampArrived();
 	void StartProc();
 
 	TSubclassOf<class APalAIController> GetNPCAIControllerClass(const struct FPalInvaderSpawnCharacterParameter& SpawnParameter) const;

@@ -274,9 +274,9 @@ public:
 };
 DUMPER7_ASSERTS_BP_PalPlayerDataCharacterMake_C_RecalcRGB;
 
-// Function BP_PalPlayerDataCharacterMake.BP_PalPlayerDataCharacterMake_C.RGBtoHSV
+// Function BP_PalPlayerDataCharacterMake.BP_PalPlayerDataCharacterMake_C.RGBToHSV
 // 0x0058 (0x0058 - 0x0000)
-struct BP_PalPlayerDataCharacterMake_C_RGBtoHSV final
+struct BP_PalPlayerDataCharacterMake_C_RGBToHSV final
 {
 public:
 	struct FLinearColor                           InRGB;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -287,7 +287,7 @@ public:
 	double                                        CallFunc_Divide_DoubleDouble_A_ImplicitCast;       // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         K2Node_MakeStruct_R_ImplicitCast;                  // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_BP_PalPlayerDataCharacterMake_C_RGBtoHSV;
+DUMPER7_ASSERTS_BP_PalPlayerDataCharacterMake_C_RGBToHSV;
 
 // Function BP_PalPlayerDataCharacterMake.BP_PalPlayerDataCharacterMake_C.GetRandomBodyMeshName
 // 0x0010 (0x0010 - 0x0000)

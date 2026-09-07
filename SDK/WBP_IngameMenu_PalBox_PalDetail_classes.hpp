@@ -12,8 +12,8 @@
 
 #include "Engine_structs.hpp"
 #include "Pal_structs.hpp"
-#include "WBP_IndividualParameterBindWidget_classes.hpp"
 #include "UMG_structs.hpp"
+#include "WBP_IndividualParameterBindWidget_classes.hpp"
 
 
 namespace SDK
@@ -121,18 +121,7 @@ public:
 	void OnInitialized();
 	void OverrideHideTalent();
 	void Set_Detail_Mode(bool IsTip);
-	void Set_Work_Suitability(const TMap<EPalWorkSuitability, int32>& WorkSuitabilities);
-	void SetAwakening(bool bAwaked);
-	void SetElementType(EPalElementType type1, EPalElementType type2);
 	void SetEmpty();
-	void SetFoodAmount(int32 FoodAmount);
-	void SetFriendShip(int32 FriendshipRank, int32 FriendshipPoint);
-	void SetGender(EPalGenderType GenderType);
-	void SetImportedFlag(bool bImportedFlag);
-	void SetPassiveSkill(TArray<class FName>& PassiveSkills);
-	void SetRank(int32 Rank);
-	void SetRarity(bool IsBoss, bool IsRare);
-	void SetSoulRank(int32 Rank);
 	void SetupPartnerSkillInfo();
 	void SetVisiblePartnerSkillInfo(bool bVisible);
 	void SetVisibleToggleSkillInfoKeyGuide(bool bVisible);
@@ -151,6 +140,17 @@ public:
 	void UpdateSanity_Binded(double nowSanity, double nowMaxSanity);
 	void UpdateSoulRank_Binded();
 	void UpdateTalentBinded();
+	void Set_Work_Suitability(const TMap<EPalWorkSuitability, int32>& WorkSuitabilities);
+	void SetAwakening(bool bAwaked);
+	void SetElementType(EPalElementType type1, EPalElementType type2);
+	void SetFoodAmount(int32 FoodAmount);
+	void SetFriendShip(int32 FriendshipRank, int32 FriendshipPoint);
+	void SetGender(EPalGenderType GenderType);
+	void SetImportedFlag(bool bImportedFlag);
+	void SetPassiveSkill(TArray<class FName>& PassiveSkills);
+	void SetRank(int32 Rank);
+	void SetRarity(bool IsBoss, bool IsRare);
+	void SetSoulRank(int32 Rank);
 
 public:
 	static class UClass* StaticClass()

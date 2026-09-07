@@ -57,24 +57,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_WildLife_C_ActionPostTick;
 
-// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_WildLife_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_WildLife_C_ActionResume;
-
-// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_WildLife_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_WildLife_C_ActionStart;
-
 // Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_WildLife_C_ActionTick final
@@ -257,7 +239,7 @@ public:
 	uint8                                         Pad_129[0x7];                                      // 0x0129(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_GetMyLocation_NewParam_3;                 // 0x0130(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsNearTwoPoint_ReturnValue_1;             // 0x0148(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EPalActionType                                K2Node_CustomEvent_Action;                         // 0x0149(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EPalActionType                                K2Node_CustomEvent_action;                         // 0x0149(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_14A[0x6];                                      // 0x014A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class AController*                            CallFunc_GetController_ReturnValue_2;              // 0x0150(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class APawn*                                  CallFunc_K2_GetPawn_ReturnValue;                   // 0x0158(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
@@ -522,19 +504,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_WildLife_C_OnFail_D878AC8F4430A5C3183029AD1B4F53CF;
 
-// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.OnSightCheckAsyncCompleted
-// 0x0018 (0x0018 - 0x0000)
-struct BP_AIAction_WildLife_C_OnSightCheckAsyncCompleted final
-{
-public:
-	bool                                          bIncludedPlayer;                                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIncludedAliveNPC;                                 // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          bIncludedEdibleDeadNPC;                            // 0x0002(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_3[0x5];                                        // 0x0003(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class APalCharacter*>                  InSightCharacters;                                 // 0x0008(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-};
-DUMPER7_ASSERTS_BP_AIAction_WildLife_C_OnSightCheckAsyncCompleted;
-
 // Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.OnSuccess_B707D59048A2C3D7CD1D13834143E5F8
 // 0x0001 (0x0001 - 0x0000)
 struct BP_AIAction_WildLife_C_OnSuccess_B707D59048A2C3D7CD1D13834143E5F8 final
@@ -595,15 +564,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_WildLife_C_RestModeUpdate;
 
-// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.SoundEvent
-// 0x0018 (0x0018 - 0x0000)
-struct BP_AIAction_WildLife_C_SoundEvent final
-{
-public:
-	struct FVector                                EmitLocation;                                      // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_WildLife_C_SoundEvent;
-
 // Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.StateUpdate
 // 0x00C8 (0x00C8 - 0x0000)
 struct BP_AIAction_WildLife_C_StateUpdate final
@@ -635,6 +595,46 @@ public:
 	float                                         CallFunc_IsNearTwoPoint_distance_ImplicitCast_1;   // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_WildLife_C_StateUpdate;
+
+// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_WildLife_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_WildLife_C_ActionResume;
+
+// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_WildLife_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_WildLife_C_ActionStart;
+
+// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.OnSightCheckAsyncCompleted
+// 0x0018 (0x0018 - 0x0000)
+struct BP_AIAction_WildLife_C_OnSightCheckAsyncCompleted final
+{
+public:
+	bool                                          bIncludedPlayer;                                   // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIncludedAliveNPC;                                 // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          bIncludedEdibleDeadNPC;                            // 0x0002(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_3[0x5];                                        // 0x0003(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class APalCharacter*>                  InSightCharacters;                                 // 0x0008(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+};
+DUMPER7_ASSERTS_BP_AIAction_WildLife_C_OnSightCheckAsyncCompleted;
+
+// Function BP_AIAction_WildLife.BP_AIAction_WildLife_C.SoundEvent
+// 0x0018 (0x0018 - 0x0000)
+struct BP_AIAction_WildLife_C_SoundEvent final
+{
+public:
+	struct FVector                                EmitLocation;                                      // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_WildLife_C_SoundEvent;
 
 }
 

@@ -408,20 +408,6 @@ void UWBP_IngameMenu_PalBox_PalList_C::Setup(class UPalIndividualCharacterSlot* 
 }
 
 
-// Function WBP_IngameMenu_PalBox_PalList.WBP_IngameMenu_PalBox_PalList_C.Unbind
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void UWBP_IngameMenu_PalBox_PalList_C::Unbind()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalList_C", "Unbind");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function WBP_IngameMenu_PalBox_PalList.WBP_IngameMenu_PalBox_PalList_C.Update Level
 // (Private, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -523,6 +509,20 @@ void UWBP_IngameMenu_PalBox_PalList_C::UpdateNickname(const class FString& NewNi
 	Parms.NewNickName = std::move(NewNickName);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalList.WBP_IngameMenu_PalBox_PalList_C.Unbind
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void UWBP_IngameMenu_PalBox_PalList_C::Unbind()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalList_C", "Unbind");
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 }

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "BP_PassiveAttackBase_classes.hpp"
 #include "Engine_structs.hpp"
 #include "MultiHitFoliageIndexArrayStruct_structs.hpp"
+#include "BP_PassiveAttackBase_classes.hpp"
 #include "Pal_structs.hpp"
 #include "AkAudio_structs.hpp"
 
@@ -56,10 +56,10 @@ public:
 	void ExecuteUbergraph_BP_SkillEffect_ClownRabbit_PartnerSkill_PlayerLowHealthBlast(int32 EntryPoint);
 	void FadeOutEffect(double DeltaSecond);
 	void GetCollision(class UPrimitiveComponent** Collision);
+	void GetRootLocationZ(class APalCharacter* Character, double* LocationZ);
 	void GetEffectType(EPalAdditionalEffectType* Effect);
 	void GetEffectValue(int32* Value);
 	void GetElement(EPalElementType* Element);
-	void GetRootLocationZ(class APalCharacter* Character, double* LocationZ);
 	void GetWeaponAttackType(EPalAttackType* AttackType);
 	void ReceiveBeginPlay();
 	void ReceiveTick(float DeltaSeconds);

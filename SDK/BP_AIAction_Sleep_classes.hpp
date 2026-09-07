@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_AIAction_CanCombatBase_classes.hpp"
 #include "Engine_structs.hpp"
+#include "BP_AIAction_CanCombatBase_classes.hpp"
 #include "AIModule_structs.hpp"
 
 
@@ -32,10 +32,10 @@ public:
 
 public:
 	void ActionFinished(class APawn* ControlledPawn, EPawnActionResult WithResult);
-	void ActionStart(class APawn* ControlledPawn);
 	void ExecuteUbergraph_BP_AIAction_Sleep(int32 EntryPoint);
 	void OnAllActionFinishDelegate_イベント_0(const class UPalActionComponent* ActionComponent);
 	void OnDamageDelegate_イベント_0(const struct FPalDamageResult& DamageResult);
+	void ActionStart(class APawn* ControlledPawn);
 
 public:
 	static class UClass* StaticClass()

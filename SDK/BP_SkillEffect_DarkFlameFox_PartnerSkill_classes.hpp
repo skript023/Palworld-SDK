@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "BP_PassiveAttackBase_classes.hpp"
 #include "Engine_structs.hpp"
 #include "MultiHitFoliageIndexArrayStruct_structs.hpp"
+#include "BP_PassiveAttackBase_classes.hpp"
 #include "Pal_structs.hpp"
 
 
@@ -54,8 +54,8 @@ public:
 	void ExecuteUbergraph_BP_SkillEffect_DarkFlameFox_PartnerSkill(int32 EntryPoint);
 	void FadeOutEffect(double DeltaSecond);
 	void GetCollision(class UPrimitiveComponent** Collision);
-	void GetElement(EPalElementType* Element);
 	void GetRootLocationZ(class APalCharacter* Character, double* LocationZ);
+	void GetElement(EPalElementType* Element);
 	void ReceiveBeginPlay();
 	void ReceiveTick(float DeltaSeconds);
 

@@ -304,9 +304,9 @@ void UWBP_PalCharacterScrollList_C::GetTopFocusTarget(class UWidget** Widget)
 // Function WBP_PalCharacterScrollList.WBP_PalCharacterScrollList_C.On Right Clicked Internal
 // (Private, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class UWBP_PalCharacterSlotButtonBase_C*buttonBase                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+// class UWBP_PalCharacterSlotButtonBase_C*ButtonBase                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_PalCharacterScrollList_C::On_Right_Clicked_Internal(class UWBP_PalCharacterSlotButtonBase_C* buttonBase)
+void UWBP_PalCharacterScrollList_C::On_Right_Clicked_Internal(class UWBP_PalCharacterSlotButtonBase_C* ButtonBase)
 {
 	static class UFunction* Func = nullptr;
 
@@ -315,7 +315,7 @@ void UWBP_PalCharacterScrollList_C::On_Right_Clicked_Internal(class UWBP_PalChar
 
 	Params::WBP_PalCharacterScrollList_C_On_Right_Clicked_Internal Parms{};
 
-	Parms.buttonBase = buttonBase;
+	Parms.ButtonBase = ButtonBase;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

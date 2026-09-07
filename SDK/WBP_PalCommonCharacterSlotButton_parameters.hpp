@@ -119,24 +119,6 @@ public:
 };
 DUMPER7_ASSERTS_WBP_PalCommonCharacterSlotButton_C_PlayUnfocusAnim;
 
-// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterButton
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_PalCommonCharacterSlotButton_C_RegisterButton final
-{
-public:
-	class UCommonButtonBase*                      Button;                                            // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_PalCommonCharacterSlotButton_C_RegisterButton;
-
-// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterCharacterSlotWidget
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_PalCommonCharacterSlotButton_C_RegisterCharacterSlotWidget final
-{
-public:
-	class UWBP_PalCharacterSlotBase_C*            characterSlotWidget;                               // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_PalCommonCharacterSlotButton_C_RegisterCharacterSlotWidget;
-
 // Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.SetEnable
 // 0x0002 (0x0002 - 0x0000)
 struct WBP_PalCommonCharacterSlotButton_C_SetEnable final
@@ -176,6 +158,24 @@ public:
 	bool                                          bAvtive;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_PalCommonCharacterSlotButton_C_SetSearchResultActive;
+
+// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterButton
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_PalCommonCharacterSlotButton_C_RegisterButton final
+{
+public:
+	class UCommonButtonBase*                      Button;                                            // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_PalCommonCharacterSlotButton_C_RegisterButton;
+
+// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterCharacterSlotWidget
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_PalCommonCharacterSlotButton_C_RegisterCharacterSlotWidget final
+{
+public:
+	class UWBP_PalCharacterSlotBase_C*            characterSlotWidget;                               // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_PalCommonCharacterSlotButton_C_RegisterCharacterSlotWidget;
 
 }
 

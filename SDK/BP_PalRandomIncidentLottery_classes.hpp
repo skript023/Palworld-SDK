@@ -18,7 +18,7 @@ namespace SDK
 
 // BlueprintGeneratedClass BP_PalRandomIncidentLottery.BP_PalRandomIncidentLottery_C
 // 0x0000 (0x0040 - 0x0040)
-class UBP_PalRandomIncidentLottery_C : public UPalRandomIncidentLotteryBase
+class UBP_PalRandomIncidentLottery_C final : public UPalRandomIncidentLotteryBase
 {
 public:
 	static class UClass* StaticClass()

@@ -147,68 +147,6 @@ void UWBP_IngameMenu_PalBox_PalDetail_C::Set_Detail_Mode(bool IsTip)
 }
 
 
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.Set Work Suitability
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const TMap<EPalWorkSuitability, int32>& WorkSuitabilities                                      (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::Set_Work_Suitability(const TMap<EPalWorkSuitability, int32>& WorkSuitabilities)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "Set Work Suitability");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_Set_Work_Suitability Parms{};
-
-	Parms.WorkSuitabilities = std::move(WorkSuitabilities);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetAwakening
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bAwaked                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetAwakening(bool bAwaked)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetAwakening");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetAwakening Parms{};
-
-	Parms.bAwaked = bAwaked;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetElementType
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// EPalElementType                         type1                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPalElementType                         type2                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetElementType(EPalElementType type1, EPalElementType type2)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetElementType");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetElementType Parms{};
-
-	Parms.type1 = type1;
-	Parms.type2 = type2;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetEmpty
 // (Public, BlueprintCallable, BlueprintEvent)
 
@@ -220,172 +158,6 @@ void UWBP_IngameMenu_PalBox_PalDetail_C::SetEmpty()
 		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetEmpty");
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetFoodAmount
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   FoodAmount                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetFoodAmount(int32 FoodAmount)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetFoodAmount");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetFoodAmount Parms{};
-
-	Parms.FoodAmount = FoodAmount;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetFriendShip
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   FriendshipRank                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// int32                                   FriendshipPoint                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetFriendShip(int32 FriendshipRank, int32 FriendshipPoint)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetFriendShip");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetFriendShip Parms{};
-
-	Parms.FriendshipRank = FriendshipRank;
-	Parms.FriendshipPoint = FriendshipPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetGender
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// EPalGenderType                          GenderType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetGender(EPalGenderType GenderType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetGender");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetGender Parms{};
-
-	Parms.GenderType = GenderType;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetImportedFlag
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    bImportedFlag                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetImportedFlag(bool bImportedFlag)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetImportedFlag");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetImportedFlag Parms{};
-
-	Parms.bImportedFlag = bImportedFlag;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetPassiveSkill
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TArray<class FName>&                    PassiveSkills                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetPassiveSkill(TArray<class FName>& PassiveSkills)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetPassiveSkill");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetPassiveSkill Parms{};
-
-	Parms.PassiveSkills = std::move(PassiveSkills);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	PassiveSkills = std::move(Parms.PassiveSkills);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetRank
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   Rank                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetRank(int32 Rank)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetRank");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetRank Parms{};
-
-	Parms.Rank = Rank;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetRarity
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    IsBoss                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    IsRare                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetRarity(bool IsBoss, bool IsRare)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetRarity");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetRarity Parms{};
-
-	Parms.IsBoss = IsBoss;
-	Parms.IsRare = IsRare;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetSoulRank
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// int32                                   Rank                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_IngameMenu_PalBox_PalDetail_C::SetSoulRank(int32 Rank)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetSoulRank");
-
-	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetSoulRank Parms{};
-
-	Parms.Rank = Rank;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -722,6 +494,234 @@ void UWBP_IngameMenu_PalBox_PalDetail_C::UpdateTalentBinded()
 		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "UpdateTalentBinded");
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.Set Work Suitability
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const TMap<EPalWorkSuitability, int32>& WorkSuitabilities                                      (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::Set_Work_Suitability(const TMap<EPalWorkSuitability, int32>& WorkSuitabilities)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "Set Work Suitability");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_Set_Work_Suitability Parms{};
+
+	Parms.WorkSuitabilities = std::move(WorkSuitabilities);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetAwakening
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bAwaked                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetAwakening(bool bAwaked)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetAwakening");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetAwakening Parms{};
+
+	Parms.bAwaked = bAwaked;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetElementType
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EPalElementType                         type1                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPalElementType                         type2                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetElementType(EPalElementType type1, EPalElementType type2)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetElementType");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetElementType Parms{};
+
+	Parms.type1 = type1;
+	Parms.type2 = type2;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetFoodAmount
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   FoodAmount                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetFoodAmount(int32 FoodAmount)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetFoodAmount");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetFoodAmount Parms{};
+
+	Parms.FoodAmount = FoodAmount;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetFriendShip
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   FriendshipRank                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   FriendshipPoint                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetFriendShip(int32 FriendshipRank, int32 FriendshipPoint)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetFriendShip");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetFriendShip Parms{};
+
+	Parms.FriendshipRank = FriendshipRank;
+	Parms.FriendshipPoint = FriendshipPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetGender
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// EPalGenderType                          GenderType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetGender(EPalGenderType GenderType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetGender");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetGender Parms{};
+
+	Parms.GenderType = GenderType;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetImportedFlag
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bImportedFlag                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetImportedFlag(bool bImportedFlag)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetImportedFlag");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetImportedFlag Parms{};
+
+	Parms.bImportedFlag = bImportedFlag;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetPassiveSkill
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// TArray<class FName>&                    PassiveSkills                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetPassiveSkill(TArray<class FName>& PassiveSkills)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetPassiveSkill");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetPassiveSkill Parms{};
+
+	Parms.PassiveSkills = std::move(PassiveSkills);
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	PassiveSkills = std::move(Parms.PassiveSkills);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetRank
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Rank                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetRank(int32 Rank)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetRank");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetRank Parms{};
+
+	Parms.Rank = Rank;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetRarity
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    IsBoss                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    IsRare                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetRarity(bool IsBoss, bool IsRare)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetRarity");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetRarity Parms{};
+
+	Parms.IsBoss = IsBoss;
+	Parms.IsRare = IsRare;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_IngameMenu_PalBox_PalDetail.WBP_IngameMenu_PalBox_PalDetail_C.SetSoulRank
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// int32                                   Rank                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_IngameMenu_PalBox_PalDetail_C::SetSoulRank(int32 Rank)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_IngameMenu_PalBox_PalDetail_C", "SetSoulRank");
+
+	Params::WBP_IngameMenu_PalBox_PalDetail_C_SetSoulRank Parms{};
+
+	Parms.Rank = Rank;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 }

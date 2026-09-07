@@ -165,20 +165,6 @@ void UWBP_PalCommonCharacterSlotButton_C::ExecuteUbergraph_WBP_PalCommonCharacte
 }
 
 
-// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.OnInitialized
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UWBP_PalCommonCharacterSlotButton_C::OnInitialized()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_PalCommonCharacterSlotButton_C", "OnInitialized");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.PlayFocusAnim
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -216,48 +202,6 @@ void UWBP_PalCommonCharacterSlotButton_C::PlayUnfocusAnim(class UWBP_PalCharacte
 	Parms.Widget = Widget;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterButton
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UCommonButtonBase**               Button                                                 (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_PalCommonCharacterSlotButton_C::RegisterButton(class UCommonButtonBase** Button)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_PalCommonCharacterSlotButton_C", "RegisterButton");
-
-	Params::WBP_PalCommonCharacterSlotButton_C_RegisterButton Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (Button != nullptr)
-		*Button = Parms.Button;
-}
-
-
-// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterCharacterSlotWidget
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWBP_PalCharacterSlotBase_C**     characterSlotWidget                                    (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_PalCommonCharacterSlotButton_C::RegisterCharacterSlotWidget(class UWBP_PalCharacterSlotBase_C** characterSlotWidget)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_PalCommonCharacterSlotButton_C", "RegisterCharacterSlotWidget");
-
-	Params::WBP_PalCommonCharacterSlotButton_C_RegisterCharacterSlotWidget Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (characterSlotWidget != nullptr)
-		*characterSlotWidget = Parms.characterSlotWidget;
 }
 
 
@@ -338,6 +282,62 @@ void UWBP_PalCommonCharacterSlotButton_C::SetSearchResultActive(bool bAvtive)
 	Parms.bAvtive = bAvtive;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.OnInitialized
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UWBP_PalCommonCharacterSlotButton_C::OnInitialized()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_PalCommonCharacterSlotButton_C", "OnInitialized");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterButton
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UCommonButtonBase**               Button                                                 (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_PalCommonCharacterSlotButton_C::RegisterButton(class UCommonButtonBase** Button)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_PalCommonCharacterSlotButton_C", "RegisterButton");
+
+	Params::WBP_PalCommonCharacterSlotButton_C_RegisterButton Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Button != nullptr)
+		*Button = Parms.Button;
+}
+
+
+// Function WBP_PalCommonCharacterSlotButton.WBP_PalCommonCharacterSlotButton_C.RegisterCharacterSlotWidget
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWBP_PalCharacterSlotBase_C**     characterSlotWidget                                    (Parm, OutParm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_PalCommonCharacterSlotButton_C::RegisterCharacterSlotWidget(class UWBP_PalCharacterSlotBase_C** characterSlotWidget)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_PalCommonCharacterSlotButton_C", "RegisterCharacterSlotWidget");
+
+	Params::WBP_PalCommonCharacterSlotButton_C_RegisterCharacterSlotWidget Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (characterSlotWidget != nullptr)
+		*characterSlotWidget = Parms.characterSlotWidget;
 }
 
 }

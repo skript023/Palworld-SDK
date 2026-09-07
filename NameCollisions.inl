@@ -9,71 +9,57 @@
 // FORWARD DECLARATIONS
 
 
-namespace ABP_RidingBoss { struct FAnimBlueprintGeneratedConstantData; }
-
 namespace ABP_YakushimaBoss002_B_Implementation { struct FAnimBlueprintGeneratedConstantData; }
 
 namespace ABP_YakushimaBoss002_R_Implementation { struct FAnimBlueprintGeneratedConstantData; }
 
+namespace ABP_LegendDeer { struct FAnimBlueprintGeneratedConstantData; }
+
 namespace ABP_YakushimaBoss002_B { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_ChickenPal_Implemantation { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_SheepBall_Implementation { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_Player_Hair028_Implementation { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_F_OldCloth001_Implimentation { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_LegendDeer_Implementation { struct FAnimBlueprintGeneratedConstantData; }
 
 namespace ABP_YakushimaBoss002_L_Implementation { struct FAnimBlueprintGeneratedConstantData; }
 
-namespace ABP_NPC_Male_DarkTrader01 { struct FAnimBlueprintGeneratedConstantData; }
+namespace ABP_YakushimaBoss002_L { struct FAnimBlueprintGeneratedConstantData; }
 
-namespace ABP_RidingPolice { struct FAnimBlueprintGeneratedConstantData; }
+namespace ABP_LegendDeer_Implementation { struct FAnimBlueprintGeneratedConstantData; }
 
 namespace ABP_NPC_Child { struct FAnimBlueprintGeneratedConstantData; }
 
+namespace ABP_RidingPolice { struct FAnimBlueprintGeneratedConstantData; }
+
+namespace ABP_RidingBoss { struct FAnimBlueprintGeneratedConstantData; }
+
+namespace ABP_NPC_Male_DarkTrader01 { struct FAnimBlueprintGeneratedConstantData; }
+
 namespace ABP_FishingRod001_Backweapon { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_Player_ForUI { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_LegendDeer { struct FAnimBlueprintGeneratedConstantData; }
 
 namespace ABP_YakushimaBoss002_R { struct FAnimBlueprintGeneratedConstantData; }
 
-namespace ABP_ChickenPal { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_YakushimaBoss002_L { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_FishingRod001 { struct FAnimBlueprintGeneratedConstantData; }
-
-namespace ABP_Weapon_AssaultRifle_011 { struct FAnimBlueprintGeneratedConstantData; }
+namespace ABP_Player_ForUI { struct FAnimBlueprintGeneratedConstantData; }
 
 
-namespace ABP_Player_Hair
+namespace ABP_Player_Head
 {
 	struct FAnimBlueprintGeneratedConstantData;
 	struct FAnimBlueprintGeneratedMutableData;
 }
 
-namespace ABP_MonsterBase
+namespace CR_PlayerClavicleAdjust
 {
-	struct FAnimBlueprintGeneratedMutableData;
-	struct FAnimBlueprintGeneratedConstantData;
+	class URigVMMemory_Literal;
+	class URigVMMemory_Work;
 }
 
 namespace CT_PlayerHandAdjustForOctavia
 {
-	class URigVMMemory_Literal;
 	class URigVMMemory_Work;
+	class URigVMMemory_Literal;
 }
 
-namespace CR_MonsterFootIK_LegendDeer
+namespace ABP_NPC_Base
 {
-	class URigVMMemory_Literal;
-	class URigVMMemory_Work;
+	struct FAnimBlueprintGeneratedConstantData;
+	struct FAnimBlueprintGeneratedMutableData;
 }
 
 namespace CT_PlayerHeadAdjustForOctavia
@@ -88,20 +74,20 @@ namespace ABP_Player
 	struct FAnimBlueprintGeneratedMutableData;
 }
 
-namespace CR_PlayerClavicleAdjust
+namespace ABP_Player_Hair
+{
+	struct FAnimBlueprintGeneratedConstantData;
+	struct FAnimBlueprintGeneratedMutableData;
+}
+
+namespace ABP_MonsterBase
+{
+	struct FAnimBlueprintGeneratedConstantData;
+	struct FAnimBlueprintGeneratedMutableData;
+}
+
+namespace CR_MonsterFootIK_LegendDeer
 {
 	class URigVMMemory_Literal;
 	class URigVMMemory_Work;
-}
-
-namespace ABP_Player_Head
-{
-	struct FAnimBlueprintGeneratedConstantData;
-	struct FAnimBlueprintGeneratedMutableData;
-}
-
-namespace ABP_NPC_Base
-{
-	struct FAnimBlueprintGeneratedConstantData;
-	struct FAnimBlueprintGeneratedMutableData;
 }

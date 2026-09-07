@@ -19,7 +19,7 @@ namespace SDK
 
 // BlueprintGeneratedClass BP_AINPC_CombatMeleeState_StepAttack_Katana.BP_AINPC_CombatMeleeState_StepAttack_Katana_C
 // 0x0010 (0x0048 - 0x0038)
-class UBP_AINPC_CombatMeleeState_StepAttack_Katana_C : public UBP_AINPC_CombatState_Base_C
+class UBP_AINPC_CombatMeleeState_StepAttack_Katana_C final : public UBP_AINPC_CombatState_Base_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0038(0x0008)(ZeroConstructor, Transient, DuplicateTransient)

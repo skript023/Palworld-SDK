@@ -26,13 +26,13 @@ public:
 	EPalCaptureSphereLevelType                    CaptureSphereType;                                 // 0x06B0(0x0001)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
+	void GetCaptureLevel(int32* Level);
+	bool DecrementBullet();
 	void OnThrowInternal(class AActor* Bullet);
 	void OnEndShootAnimation(class UAnimMontage* Montage);
 	void On_Throw();
 	void GetThrowObjectClass(class UClass** ThrowObject);
 	class FName GetEquipSocketName();
-	void GetCaptureLevel(int32* Level);
-	bool DecrementBullet();
 
 public:
 	static class UClass* StaticClass()

@@ -57,6 +57,16 @@ public:
 };
 DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Preset_C_GetRestoreFocusTarget;
 
+// Function WBP_CharaCre_ScrollBoxContent_Preset.WBP_CharaCre_ScrollBoxContent_Preset_C.OnClickedPresetButton_Internal
+// 0x0010 (0x0010 - 0x0000)
+struct WBP_CharaCre_ScrollBoxContent_Preset_C_OnClickedPresetButton_Internal final
+{
+public:
+	class UWBP_CharaCre_PresetButton_C*           Widget;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_GetBindedPresetName_PresetName;           // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Preset_C_OnClickedPresetButton_Internal;
+
 // Function WBP_CharaCre_ScrollBoxContent_Preset.WBP_CharaCre_ScrollBoxContent_Preset_C.GetTopFocusTarget
 // 0x0020 (0x0020 - 0x0000)
 struct WBP_CharaCre_ScrollBoxContent_Preset_C_GetTopFocusTarget final
@@ -69,16 +79,6 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0019(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Preset_C_GetTopFocusTarget;
-
-// Function WBP_CharaCre_ScrollBoxContent_Preset.WBP_CharaCre_ScrollBoxContent_Preset_C.OnClickedPresetButton_Internal
-// 0x0010 (0x0010 - 0x0000)
-struct WBP_CharaCre_ScrollBoxContent_Preset_C_OnClickedPresetButton_Internal final
-{
-public:
-	class UWBP_CharaCre_PresetButton_C*           Widget;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_GetBindedPresetName_PresetName;           // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_CharaCre_ScrollBoxContent_Preset_C_OnClickedPresetButton_Internal;
 
 }
 

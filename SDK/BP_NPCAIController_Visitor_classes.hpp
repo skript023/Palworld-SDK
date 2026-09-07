@@ -44,6 +44,7 @@ public:
 	void ForceEscapeStartFortOutSide(class AActor* StartActor, class AActor* TargetActor);
 	void OnArrivedTargetPoint();
 	void OnCancelInvader();
+	void OnDead(const class AActor* LastAttacker);
 	void OnRecruited();
 	void OnStuck();
 	void OnWaitFinished();
@@ -53,7 +54,6 @@ public:
 	void StartReturnToSpawnedPointAction();
 	void StartTravelToBaseCamp();
 	void StartWaitAction();
-	void OnDead(const class AActor* LastAttacker);
 	void ReceiveBeginPlay();
 	void ReceivePossess(class APawn* PossessedPawn);
 	void ReceiveTick(float DeltaSeconds);

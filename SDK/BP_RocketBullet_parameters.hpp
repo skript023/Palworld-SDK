@@ -71,6 +71,15 @@ public:
 };
 DUMPER7_ASSERTS_BP_RocketBullet_C_OnDestroy;
 
+// Function BP_RocketBullet.BP_RocketBullet_C.ReceiveTick
+// 0x0004 (0x0004 - 0x0000)
+struct BP_RocketBullet_C_ReceiveTick final
+{
+public:
+	float                                         DeltaSeconds;                                      // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_RocketBullet_C_ReceiveTick;
+
 // Function BP_RocketBullet.BP_RocketBullet_C.OnHitToActor
 // 0x0100 (0x0100 - 0x0000)
 struct BP_RocketBullet_C_OnHitToActor final
@@ -82,15 +91,6 @@ public:
 	struct FHitResult                             Hit;                                               // 0x0018(0x00E8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_BP_RocketBullet_C_OnHitToActor;
-
-// Function BP_RocketBullet.BP_RocketBullet_C.ReceiveTick
-// 0x0004 (0x0004 - 0x0000)
-struct BP_RocketBullet_C_ReceiveTick final
-{
-public:
-	float                                         DeltaSeconds;                                      // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_RocketBullet_C_ReceiveTick;
 
 }
 

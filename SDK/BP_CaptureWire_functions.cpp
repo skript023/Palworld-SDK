@@ -17,6 +17,46 @@
 namespace SDK
 {
 
+// Function BP_CaptureWire.BP_CaptureWire_C.ExecuteUbergraph_BP_CaptureWire
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_CaptureWire_C::ExecuteUbergraph_BP_CaptureWire(int32 EntryPoint)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_CaptureWire_C", "ExecuteUbergraph_BP_CaptureWire");
+
+	Params::BP_CaptureWire_C_ExecuteUbergraph_BP_CaptureWire Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_CaptureWire.BP_CaptureWire_C.CaptureEffect
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FPalDeadInfo&              DeadInfo                                               (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void ABP_CaptureWire_C::CaptureEffect(const struct FPalDeadInfo& DeadInfo)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_CaptureWire_C", "CaptureEffect");
+
+	Params::BP_CaptureWire_C_CaptureEffect Parms{};
+
+	Parms.DeadInfo = std::move(DeadInfo);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function BP_CaptureWire.BP_CaptureWire_C.UpdateWireMesh
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 
@@ -110,46 +150,6 @@ void ABP_CaptureWire_C::FixMonsterInSphere()
 		Func = Class->GetFunction("BP_CaptureWire_C", "FixMonsterInSphere");
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BP_CaptureWire.BP_CaptureWire_C.ExecuteUbergraph_BP_CaptureWire
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_CaptureWire_C::ExecuteUbergraph_BP_CaptureWire(int32 EntryPoint)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_CaptureWire_C", "ExecuteUbergraph_BP_CaptureWire");
-
-	Params::BP_CaptureWire_C_ExecuteUbergraph_BP_CaptureWire Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_CaptureWire.BP_CaptureWire_C.CaptureEffect
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FPalDeadInfo&              DeadInfo                                               (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void ABP_CaptureWire_C::CaptureEffect(const struct FPalDeadInfo& DeadInfo)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_CaptureWire_C", "CaptureEffect");
-
-	Params::BP_CaptureWire_C_CaptureEffect Parms{};
-
-	Parms.DeadInfo = std::move(DeadInfo);
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 }

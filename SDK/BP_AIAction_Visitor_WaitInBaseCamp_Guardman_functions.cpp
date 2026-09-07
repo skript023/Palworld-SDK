@@ -39,46 +39,6 @@ void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::ActionFinished(class APawn*
 }
 
 
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionResume
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::ActionResume(class APawn* ControlledPawn)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "ActionResume");
-
-	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionResume Parms{};
-
-	Parms.ControlledPawn = ControlledPawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionStart
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::ActionStart(class APawn* ControlledPawn)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "ActionStart");
-
-	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionStart Parms{};
-
-	Parms.ControlledPawn = ControlledPawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionTick
 // (Event, Public, BlueprintEvent)
 // Parameters:
@@ -121,26 +81,6 @@ void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::ExecuteUbergraph_BP_AIActio
 }
 
 
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Fun_Damage_AIResponse
-// (Private, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FPalDamageResult&          DamageResult                                           (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::Fun_Damage_AIResponse(const struct FPalDamageResult& DamageResult)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "Fun_Damage_AIResponse");
-
-	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Fun_Damage_AIResponse Parms{};
-
-	Parms.DamageResult = std::move(DamageResult);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.IsVisitorLeaderTalking
 // (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -173,6 +113,88 @@ void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::OnLeaderArrived()
 		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "OnLeaderArrived");
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Tick Move to Base Camp
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class AActor*                           ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// float                                   DeltaTime                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::Tick_Move_to_Base_Camp(class AActor* ControlledPawn, float DeltaTime)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "Tick Move to Base Camp");
+
+	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Tick_Move_to_Base_Camp Parms{};
+
+	Parms.ControlledPawn = ControlledPawn;
+	Parms.DeltaTime = DeltaTime;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionResume
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::ActionResume(class APawn* ControlledPawn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "ActionResume");
+
+	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionResume Parms{};
+
+	Parms.ControlledPawn = ControlledPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionStart
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::ActionStart(class APawn* ControlledPawn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "ActionStart");
+
+	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionStart Parms{};
+
+	Parms.ControlledPawn = ControlledPawn;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Fun_Damage_AIResponse
+// (Private, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FPalDamageResult&          DamageResult                                           (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::Fun_Damage_AIResponse(const struct FPalDamageResult& DamageResult)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "Fun_Damage_AIResponse");
+
+	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Fun_Damage_AIResponse Parms{};
+
+	Parms.DamageResult = std::move(DamageResult);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -217,28 +239,6 @@ void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::SoundEvent(const struct FVe
 	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_SoundEvent Parms{};
 
 	Parms.EmitLocation = std::move(EmitLocation);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Tick Move to Base Camp
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class AActor*                           ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// float                                   DeltaTime                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UBP_AIAction_Visitor_WaitInBaseCamp_Guardman_C::Tick_Move_to_Base_Camp(class AActor* ControlledPawn, float DeltaTime)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C", "Tick Move to Base Camp");
-
-	Params::BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Tick_Move_to_Base_Camp Parms{};
-
-	Parms.ControlledPawn = ControlledPawn;
-	Parms.DeltaTime = DeltaTime;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

@@ -16,46 +16,6 @@
 namespace SDK::Params
 {
 
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.OnDataChanged
-// 0x000C (0x000C - 0x0000)
-struct BP_LevelGimmick_AreaBarrier_C_OnDataChanged final
-{
-public:
-	struct FPalLevelGimmick_AreaBarrier_ViewModel InViewModel;                                       // 0x0000(0x000C)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-};
-DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_OnDataChanged;
-
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.ExecuteUbergraph_BP_LevelGimmick_AreaBarrier
-// 0x0020 (0x0020 - 0x0000)
-struct BP_LevelGimmick_AreaBarrier_C_ExecuteUbergraph_BP_LevelGimmick_AreaBarrier final
-{
-public:
-	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPalLevelGimmick_AreaBarrier_ViewModel K2Node_Event_InViewModel;                          // 0x0004(0x000C)(ConstParm, NoDestructor)
-	float                                         K2Node_Event_DeltaSeconds;                         // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	double                                        CallFunc_UpdateNiagaraFadeOut_DeltaSeconds_ImplicitCast; // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_ExecuteUbergraph_BP_LevelGimmick_AreaBarrier;
-
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraReset
-// 0x0001 (0x0001 - 0x0000)
-struct BP_LevelGimmick_AreaBarrier_C_DebugNiagaraReset final
-{
-public:
-	bool                                          CallFunc_IsDevelopmentBuild_ReturnValue;           // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_DebugNiagaraReset;
-
-// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraFadeOut
-// 0x0001 (0x0001 - 0x0000)
-struct BP_LevelGimmick_AreaBarrier_C_DebugNiagaraFadeOut final
-{
-public:
-	bool                                          CallFunc_IsDevelopmentBuild_ReturnValue;           // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_DebugNiagaraFadeOut;
-
 // Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.UpdateView
 // 0x000C (0x000C - 0x0000)
 struct BP_LevelGimmick_AreaBarrier_C_UpdateView final
@@ -106,6 +66,46 @@ public:
 	float                                         DeltaSeconds;                                      // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_ReceiveTick;
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.OnDataChanged
+// 0x000C (0x000C - 0x0000)
+struct BP_LevelGimmick_AreaBarrier_C_OnDataChanged final
+{
+public:
+	struct FPalLevelGimmick_AreaBarrier_ViewModel InViewModel;                                       // 0x0000(0x000C)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+};
+DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_OnDataChanged;
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.ExecuteUbergraph_BP_LevelGimmick_AreaBarrier
+// 0x0020 (0x0020 - 0x0000)
+struct BP_LevelGimmick_AreaBarrier_C_ExecuteUbergraph_BP_LevelGimmick_AreaBarrier final
+{
+public:
+	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPalLevelGimmick_AreaBarrier_ViewModel K2Node_Event_InViewModel;                          // 0x0004(0x000C)(ConstParm, NoDestructor)
+	float                                         K2Node_Event_DeltaSeconds;                         // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	double                                        CallFunc_UpdateNiagaraFadeOut_DeltaSeconds_ImplicitCast; // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_ExecuteUbergraph_BP_LevelGimmick_AreaBarrier;
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraReset
+// 0x0001 (0x0001 - 0x0000)
+struct BP_LevelGimmick_AreaBarrier_C_DebugNiagaraReset final
+{
+public:
+	bool                                          CallFunc_IsDevelopmentBuild_ReturnValue;           // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_DebugNiagaraReset;
+
+// Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.DebugNiagaraFadeOut
+// 0x0001 (0x0001 - 0x0000)
+struct BP_LevelGimmick_AreaBarrier_C_DebugNiagaraFadeOut final
+{
+public:
+	bool                                          CallFunc_IsDevelopmentBuild_ReturnValue;           // 0x0000(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_LevelGimmick_AreaBarrier_C_DebugNiagaraFadeOut;
 
 // Function BP_LevelGimmick_AreaBarrier.BP_LevelGimmick_AreaBarrier_C.GetTeleportPoints
 // 0x0020 (0x0020 - 0x0000)

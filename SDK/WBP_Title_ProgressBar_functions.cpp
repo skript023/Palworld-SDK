@@ -17,6 +17,26 @@
 namespace SDK
 {
 
+// Function WBP_Title_ProgressBar.WBP_Title_ProgressBar_C.ExecuteUbergraph_WBP_Title_ProgressBar
+// (Final, UbergraphFunction, HasDefaults)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_Title_ProgressBar_C::ExecuteUbergraph_WBP_Title_ProgressBar(int32 EntryPoint)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_Title_ProgressBar_C", "ExecuteUbergraph_WBP_Title_ProgressBar");
+
+	Params::WBP_Title_ProgressBar_C_ExecuteUbergraph_WBP_Title_ProgressBar Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
 // Function WBP_Title_ProgressBar.WBP_Title_ProgressBar_C.Tick
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 // Parameters:
@@ -70,26 +90,6 @@ void UWBP_Title_ProgressBar_C::SetProgressBar()
 		Func = Class->GetFunction("WBP_Title_ProgressBar_C", "SetProgressBar");
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function WBP_Title_ProgressBar.WBP_Title_ProgressBar_C.ExecuteUbergraph_WBP_Title_ProgressBar
-// (Final, UbergraphFunction, HasDefaults)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_Title_ProgressBar_C::ExecuteUbergraph_WBP_Title_ProgressBar(int32 EntryPoint)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_Title_ProgressBar_C", "ExecuteUbergraph_WBP_Title_ProgressBar");
-
-	Params::WBP_Title_ProgressBar_C_ExecuteUbergraph_WBP_Title_ProgressBar Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 }

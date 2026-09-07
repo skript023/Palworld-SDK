@@ -36,15 +36,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_EatDeadBody_C_ActionPause;
 
-// Function BP_AIAction_EatDeadBody.BP_AIAction_EatDeadBody_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_EatDeadBody_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_EatDeadBody_C_ActionStart;
-
 // Function BP_AIAction_EatDeadBody.BP_AIAction_EatDeadBody_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_EatDeadBody_C_ActionTick final
@@ -135,6 +126,15 @@ public:
 	class APawn*                                  CallFunc_K2_GetPawn_ReturnValue;                   // 0x0010(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_EatDeadBody_C_SelfPawn;
+
+// Function BP_AIAction_EatDeadBody.BP_AIAction_EatDeadBody_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_EatDeadBody_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_EatDeadBody_C_ActionStart;
 
 }
 

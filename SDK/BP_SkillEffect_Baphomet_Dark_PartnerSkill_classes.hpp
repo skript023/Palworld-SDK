@@ -39,11 +39,11 @@ public:
 	void AbortBarrier();
 	void BndEvt__BP_UniqueSkillEffect_LegendDeer_CoopBarrier_Barrier_PalSkillDamageReaction_K2Node_ComponentBoundEvent_1_OnSkillHPUpdateDelegate__DelegateSignature(float CurrentHP, float MaxHP);
 	void ExecuteUbergraph_BP_SkillEffect_Baphomet_Dark_PartnerSkill(int32 EntryPoint);
-	void FadeOutEffect(double DeltaSecond);
 	void ProcessDamage(double CurrentHP, double MaxHP);
 	void SetActorCollision(bool isDisable);
 	void SetFade();
 	void SetParam(double Hp, double Time);
+	void FadeOutEffect(double DeltaSecond);
 	void ReceiveBeginPlay();
 	void ReceiveEndPlay(EEndPlayReason EndPlayReason);
 	void ReceiveTick(float DeltaSeconds);

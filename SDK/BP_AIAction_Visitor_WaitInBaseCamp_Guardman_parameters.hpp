@@ -28,24 +28,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionFinished;
 
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionResume;
-
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionStart;
-
 // Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionTick final
@@ -95,15 +77,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ExecuteUbergraph_BP_AIAction_Visitor_WaitInBaseCamp_Guardman;
 
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Fun_Damage_AIResponse
-// 0x0060 (0x0060 - 0x0000)
-struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Fun_Damage_AIResponse final
-{
-public:
-	struct FPalDamageResult                       DamageResult;                                      // 0x0000(0x0060)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Fun_Damage_AIResponse;
-
 // Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.IsVisitorLeaderTalking
 // 0x0040 (0x0040 - 0x0000)
 struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_IsVisitorLeaderTalking final
@@ -122,6 +95,52 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_IsVisitorLeaderTalking;
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Tick Move to Base Camp
+// 0x0070 (0x0070 - 0x0000)
+struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Tick_Move_to_Base_Camp final
+{
+public:
+	class AActor*                                 ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	float                                         DeltaTime;                                         // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          EnableFormationLocation;                           // 0x000C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector                                MoveLocation;                                      // 0x0010(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                tempCampToSelf;                                    // 0x0028(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_GetMoveLocation_ReturnValue;              // 0x0040(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AController*                            CallFunc_GetController_ReturnValue;                // 0x0058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsVisitorLeaderTalking_IsTalking;         // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_61[0x7];                                       // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class AController*                            CallFunc_GetController_ReturnValue_1;              // 0x0068(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Tick_Move_to_Base_Camp;
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionResume;
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_ActionStart;
+
+// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Fun_Damage_AIResponse
+// 0x0060 (0x0060 - 0x0000)
+struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Fun_Damage_AIResponse final
+{
+public:
+	struct FPalDamageResult                       DamageResult;                                      // 0x0000(0x0060)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Fun_Damage_AIResponse;
 
 // Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Sight Check and Response
 // 0x0003 (0x0003 - 0x0000)
@@ -142,25 +161,6 @@ public:
 	struct FVector                                EmitLocation;                                      // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_SoundEvent;
-
-// Function BP_AIAction_Visitor_WaitInBaseCamp_Guardman.BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C.Tick Move to Base Camp
-// 0x0070 (0x0070 - 0x0000)
-struct BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Tick_Move_to_Base_Camp final
-{
-public:
-	class AActor*                                 ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	float                                         DeltaTime;                                         // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          EnableFormationLocation;                           // 0x000C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector                                MoveLocation;                                      // 0x0010(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                tempCampToSelf;                                    // 0x0028(0x0018)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_GetMoveLocation_ReturnValue;              // 0x0040(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AController*                            CallFunc_GetController_ReturnValue;                // 0x0058(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsVisitorLeaderTalking_IsTalking;         // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_61[0x7];                                       // 0x0061(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class AController*                            CallFunc_GetController_ReturnValue_1;              // 0x0068(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_WaitInBaseCamp_Guardman_C_Tick_Move_to_Base_Camp;
 
 }
 

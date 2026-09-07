@@ -17,26 +17,6 @@
 namespace SDK
 {
 
-// Function BP_AIAction_Visitor_ReturnSpawnedPoint.BP_AIAction_Visitor_ReturnSpawnedPoint_C.ActionStart
-// (Event, Public, BlueprintEvent)
-// Parameters:
-// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-
-void UBP_AIAction_Visitor_ReturnSpawnedPoint_C::ActionStart(class APawn* ControlledPawn)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AIAction_Visitor_ReturnSpawnedPoint_C", "ActionStart");
-
-	Params::BP_AIAction_Visitor_ReturnSpawnedPoint_C_ActionStart Parms{};
-
-	Parms.ControlledPawn = ControlledPawn;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function BP_AIAction_Visitor_ReturnSpawnedPoint.BP_AIAction_Visitor_ReturnSpawnedPoint_C.ActionTick
 // (Event, Public, BlueprintEvent)
 // Parameters:
@@ -114,6 +94,26 @@ void UBP_AIAction_Visitor_ReturnSpawnedPoint_C::カスタムイベント_0(const
 	Params::BP_AIAction_Visitor_ReturnSpawnedPoint_C_カスタムイベント_0 Parms{};
 
 	Parms.ID = std::move(ID);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_AIAction_Visitor_ReturnSpawnedPoint.BP_AIAction_Visitor_ReturnSpawnedPoint_C.ActionStart
+// (Event, Public, BlueprintEvent)
+// Parameters:
+// class APawn*                            ControlledPawn                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+
+void UBP_AIAction_Visitor_ReturnSpawnedPoint_C::ActionStart(class APawn* ControlledPawn)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_AIAction_Visitor_ReturnSpawnedPoint_C", "ActionStart");
+
+	Params::BP_AIAction_Visitor_ReturnSpawnedPoint_C_ActionStart Parms{};
+
+	Parms.ControlledPawn = ControlledPawn;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

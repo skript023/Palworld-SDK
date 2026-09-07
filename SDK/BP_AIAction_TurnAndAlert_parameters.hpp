@@ -47,24 +47,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_TurnAndAlert_C_ActionPause;
 
-// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_TurnAndAlert_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_TurnAndAlert_C_ActionResume;
-
-// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_TurnAndAlert_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_TurnAndAlert_C_ActionStart;
-
 // Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.CancelEncountAction
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_TurnAndAlert_C_CancelEncountAction final
@@ -214,6 +196,24 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_TurnAndAlert_C_StopTurnAction;
+
+// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_TurnAndAlert_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_TurnAndAlert_C_ActionResume;
+
+// Function BP_AIAction_TurnAndAlert.BP_AIAction_TurnAndAlert_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_TurnAndAlert_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_TurnAndAlert_C_ActionStart;
 
 }
 

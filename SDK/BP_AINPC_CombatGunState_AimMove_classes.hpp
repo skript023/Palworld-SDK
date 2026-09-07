@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "BP_AINPC_CombatState_Base_classes.hpp"
 #include "CoreUObject_structs.hpp"
+#include "BP_AINPC_CombatState_Base_classes.hpp"
 
 
 namespace SDK
@@ -24,7 +24,7 @@ class UBP_AINPC_CombatGunState_AimMove_C : public UBP_AINPC_CombatState_Base_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0038(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FVector                                MoveDIrection;                                     // 0x0040(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                MoveDirection;                                     // 0x0040(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void CanMove(bool* CanMove_0);

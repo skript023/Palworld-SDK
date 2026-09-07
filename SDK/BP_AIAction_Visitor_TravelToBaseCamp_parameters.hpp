@@ -46,24 +46,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_C_ActionPause;
 
-// Function BP_AIAction_Visitor_TravelToBaseCamp.BP_AIAction_Visitor_TravelToBaseCamp_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Visitor_TravelToBaseCamp_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_C_ActionResume;
-
-// Function BP_AIAction_Visitor_TravelToBaseCamp.BP_AIAction_Visitor_TravelToBaseCamp_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Visitor_TravelToBaseCamp_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_C_ActionStart;
-
 // Function BP_AIAction_Visitor_TravelToBaseCamp.BP_AIAction_Visitor_TravelToBaseCamp_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_Visitor_TravelToBaseCamp_C_ActionTick final
@@ -131,6 +113,24 @@ public:
 	double                                        CallFunc_Add_DoubleDouble_B_ImplicitCast;          // 0x00F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_C_Tick_Move_to_Base_Camp;
+
+// Function BP_AIAction_Visitor_TravelToBaseCamp.BP_AIAction_Visitor_TravelToBaseCamp_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Visitor_TravelToBaseCamp_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_C_ActionResume;
+
+// Function BP_AIAction_Visitor_TravelToBaseCamp.BP_AIAction_Visitor_TravelToBaseCamp_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Visitor_TravelToBaseCamp_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_C_ActionStart;
 
 // Function BP_AIAction_Visitor_TravelToBaseCamp.BP_AIAction_Visitor_TravelToBaseCamp_C.Sight Check and Response
 // 0x0003 (0x0003 - 0x0000)

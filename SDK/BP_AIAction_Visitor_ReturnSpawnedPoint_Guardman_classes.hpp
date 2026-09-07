@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "BP_AIAction_CanCombatBase_classes.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "BP_AIAction_CanCombatBase_classes.hpp"
 
 
 namespace SDK
@@ -28,11 +28,11 @@ public:
 	class UPalVisitorFormationMoveModule*         FormationMoveModule;                               // 0x0198(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
-	void ActionStart(class APawn* ControlledPawn);
 	void ActionTick(class APawn* ControlledPawn, float DeltaSeconds);
 	void ExecuteUbergraph_BP_AIAction_Visitor_ReturnSpawnedPoint_Guardman(int32 EntryPoint);
 	void カスタムイベント(class UPalVisualEffectBase* VisualEffect);
 	void カスタムイベント_0(const struct FPalInstanceID& ID);
+	void ActionStart(class APawn* ControlledPawn);
 
 public:
 	static class UClass* StaticClass()

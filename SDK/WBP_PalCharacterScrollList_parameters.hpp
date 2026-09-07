@@ -83,7 +83,7 @@ public:
 	TDelegate<void(class UWBP_PalCharacterSlotButtonBase_C* Widget)> K2Node_CreateDelegate_OutputDelegate_3; // 0x0038(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void(class UWBP_PalCharacterSlotButtonBase_C* SlotButton)> K2Node_CreateDelegate_OutputDelegate_4; // 0x0048(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void(class UWBP_PalCharacterSlotButtonBase_C* SlotButton)> K2Node_CreateDelegate_OutputDelegate_5; // 0x0058(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(class UWBP_PalCharacterSlotButtonBase_C* buttonBase)> K2Node_CreateDelegate_OutputDelegate_6; // 0x0068(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(class UWBP_PalCharacterSlotButtonBase_C* ButtonBase)> K2Node_CreateDelegate_OutputDelegate_6; // 0x0068(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void(class UWBP_PalCharacterSlotButtonBase_C* Widget, EPalItemSlotPressType PressType)> K2Node_CreateDelegate_OutputDelegate_7; // 0x0078(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void(class UWBP_PalCharacterSlotButtonBase_C* SelfButton)> K2Node_CreateDelegate_OutputDelegate_8; // 0x0088(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
@@ -208,7 +208,7 @@ DUMPER7_ASSERTS_WBP_PalCharacterScrollList_C_GetTopFocusTarget;
 struct WBP_PalCharacterScrollList_C_On_Right_Clicked_Internal final
 {
 public:
-	class UWBP_PalCharacterSlotButtonBase_C*      buttonBase;                                        // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class UWBP_PalCharacterSlotButtonBase_C*      ButtonBase;                                        // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_WBP_PalCharacterScrollList_C_On_Right_Clicked_Internal;
 

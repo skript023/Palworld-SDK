@@ -47,24 +47,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIActionEscape_C_ActionPause;
 
-// Function BP_AIActionEscape.BP_AIActionEscape_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIActionEscape_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIActionEscape_C_ActionResume;
-
-// Function BP_AIActionEscape.BP_AIActionEscape_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIActionEscape_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIActionEscape_C_ActionStart;
-
 // Function BP_AIActionEscape.BP_AIActionEscape_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIActionEscape_C_ActionTick final
@@ -210,15 +192,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIActionEscape_C_OnFail_023A017548911A48339C18BEF9D1B042;
 
-// Function BP_AIActionEscape.BP_AIActionEscape_C.OnSquadMemberDeadEvent
-// 0x0050 (0x0050 - 0x0000)
-struct BP_AIActionEscape_C_OnSquadMemberDeadEvent final
-{
-public:
-	struct FPalDeadInfo                           DeadInbfo;                                         // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_BP_AIActionEscape_C_OnSquadMemberDeadEvent;
-
 // Function BP_AIActionEscape.BP_AIActionEscape_C.OnSuccess_023A017548911A48339C18BEF9D1B042
 // 0x0001 (0x0001 - 0x0000)
 struct BP_AIActionEscape_C_OnSuccess_023A017548911A48339C18BEF9D1B042 final
@@ -287,6 +260,33 @@ public:
 	float                                         CallFunc_MakeRotator_Yaw_ImplicitCast;             // 0x0320(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIActionEscape_C_SetGoalLocation;
+
+// Function BP_AIActionEscape.BP_AIActionEscape_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIActionEscape_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIActionEscape_C_ActionResume;
+
+// Function BP_AIActionEscape.BP_AIActionEscape_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIActionEscape_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIActionEscape_C_ActionStart;
+
+// Function BP_AIActionEscape.BP_AIActionEscape_C.OnSquadMemberDeadEvent
+// 0x0050 (0x0050 - 0x0000)
+struct BP_AIActionEscape_C_OnSquadMemberDeadEvent final
+{
+public:
+	struct FPalDeadInfo                           DeadInbfo;                                         // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_BP_AIActionEscape_C_OnSquadMemberDeadEvent;
 
 // Function BP_AIActionEscape.BP_AIActionEscape_C.SoundEvent
 // 0x0018 (0x0018 - 0x0000)

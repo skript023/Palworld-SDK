@@ -210,20 +210,6 @@ public:
 };
 DUMPER7_ASSERTS_WBP_IngameMenu_PalBox_PalList_C_Setup;
 
-// Function WBP_IngameMenu_PalBox_PalList.WBP_IngameMenu_PalBox_PalList_C.Unbind
-// 0x0030 (0x0030 - 0x0000)
-struct WBP_IngameMenu_PalBox_PalList_C_Unbind final
-{
-public:
-	TDelegate<void(const class FName& NewSkinName)> K2Node_CreateDelegate_OutputDelegate;            // 0x0000(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UPalIndividualCharacterHandle*          CallFunc_GetBindedHandle_targetHandle;             // 0x0010(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPalIndividualCharacterParameter*       CallFunc_TryGetIndividualParameter_ReturnValue;    // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_IngameMenu_PalBox_PalList_C_Unbind;
-
 // Function WBP_IngameMenu_PalBox_PalList.WBP_IngameMenu_PalBox_PalList_C.Update Level
 // 0x0038 (0x0038 - 0x0000)
 struct WBP_IngameMenu_PalBox_PalList_C_Update_Level final
@@ -320,6 +306,20 @@ public:
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0010(0x0018)()
 };
 DUMPER7_ASSERTS_WBP_IngameMenu_PalBox_PalList_C_UpdateNickname;
+
+// Function WBP_IngameMenu_PalBox_PalList.WBP_IngameMenu_PalBox_PalList_C.Unbind
+// 0x0030 (0x0030 - 0x0000)
+struct WBP_IngameMenu_PalBox_PalList_C_Unbind final
+{
+public:
+	TDelegate<void(const class FName& NewSkinName)> K2Node_CreateDelegate_OutputDelegate;            // 0x0000(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UPalIndividualCharacterHandle*          CallFunc_GetBindedHandle_targetHandle;             // 0x0010(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPalIndividualCharacterParameter*       CallFunc_TryGetIndividualParameter_ReturnValue;    // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_IngameMenu_PalBox_PalList_C_Unbind;
 
 }
 

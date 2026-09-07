@@ -28,24 +28,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionFinished;
 
-// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionResume;
-
-// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionStart;
-
 // Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionTick final
@@ -114,26 +96,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_IsVisitorLeaderTalking;
 
-// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.Sight Check and Response
-// 0x0003 (0x0003 - 0x0000)
-struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_Sight_Check_and_Response final
-{
-public:
-	EPalAIResponseType                            Current;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          OverrideIsDamage;                                  // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          ChangeNextAction;                                  // 0x0002(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_Sight_Check_and_Response;
-
-// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.SoundEvent
-// 0x0018 (0x0018 - 0x0000)
-struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_SoundEvent final
-{
-public:
-	struct FVector                                EmitLocation;                                      // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_SoundEvent;
-
 // Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.Tick Move to Base Camp
 // 0x0138 (0x0138 - 0x0000)
 struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_Tick_Move_to_Base_Camp final
@@ -171,6 +133,44 @@ public:
 	double                                        CallFunc_Add_DoubleDouble_B_ImplicitCast;          // 0x0130(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_Tick_Move_to_Base_Camp;
+
+// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionResume;
+
+// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_ActionStart;
+
+// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.Sight Check and Response
+// 0x0003 (0x0003 - 0x0000)
+struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_Sight_Check_and_Response final
+{
+public:
+	EPalAIResponseType                            Current;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          OverrideIsDamage;                                  // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          ChangeNextAction;                                  // 0x0002(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_Sight_Check_and_Response;
+
+// Function BP_AIAction_Visitor_TravelToBaseCamp_Guardman.BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C.SoundEvent
+// 0x0018 (0x0018 - 0x0000)
+struct BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_SoundEvent final
+{
+public:
+	struct FVector                                EmitLocation;                                      // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Visitor_TravelToBaseCamp_Guardman_C_SoundEvent;
 
 }
 

@@ -20,14 +20,116 @@
 namespace SDK::Params
 {
 
-// Function WBP_OptionSettings.WBP_OptionSettings_C.ApplySettings
+// Function WBP_OptionSettings.WBP_OptionSettings_C.SetDefault
 // 0x0001 (0x0001 - 0x0000)
-struct WBP_OptionSettings_C_ApplySettings final
+struct WBP_OptionSettings_C_SetDefault final
 {
 public:
 	bool                                          Confirmed;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_OptionSettings_C_ApplySettings;
+DUMPER7_ASSERTS_WBP_OptionSettings_C_SetDefault;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.Set Tab Action
+// 0x002C (0x002C - 0x0000)
+struct WBP_OptionSettings_C_Set_Tab_Action final
+{
+public:
+	bool                                          Bind;                                              // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x3];                                        // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0004(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0014(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	struct FPalUIActionBindData                   CallFunc_RegisterActionBinding_ReturnValue;        // 0x0024(0x0004)(NoDestructor)
+	struct FPalUIActionBindData                   CallFunc_RegisterActionBinding_ReturnValue_1;      // 0x0028(0x0004)(NoDestructor)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_Set_Tab_Action;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.ResetScroll
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_OptionSettings_C_ResetScroll final
+{
+public:
+	class UScrollBox*                             CallFunc_GetScrollBox_ScrollBox;                   // 0x0000(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_ResetScroll;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.ResetInnerSettingWidgets
+// 0x0050 (0x0050 - 0x0000)
+struct WBP_OptionSettings_C_ResetInnerSettingWidgets final
+{
+public:
+	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue;              // 0x0000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UWBP_Key_Settings_C*                    CallFunc_Create_ReturnValue;                       // 0x0008(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_1;            // 0x0010(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UWBP_Other_Settings_C*                  CallFunc_Create_ReturnValue_1;                     // 0x0018(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_2;            // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UWBP_Control_Settings_C*                CallFunc_Create_ReturnValue_2;                     // 0x0028(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_3;            // 0x0030(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UWBP_Sound_Settings_C*                  CallFunc_Create_ReturnValue_3;                     // 0x0038(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_4;            // 0x0040(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class UWBP_Graphic_Settings_C*                CallFunc_Create_ReturnValue_4;                     // 0x0048(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_ResetInnerSettingWidgets;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.OpenKeyConflictWarning
+// 0x0038 (0x0038 - 0x0000)
+struct WBP_OptionSettings_C_OpenKeyConflictWarning final
+{
+public:
+	TDelegate<void(bool bResult)>                 K2Node_CreateDelegate_OutputDelegate;              // 0x0000(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	class FText                                   CallFunc_GetLocalizedTextFromHandle_Text;          // 0x0010(0x0018)()
+	struct FGuid                                  CallFunc_Dialog_ReturnValue;                       // 0x0028(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_OpenKeyConflictWarning;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.OnClosedModSettings
+// 0x0008 (0x0008 - 0x0000)
+struct WBP_OptionSettings_C_OnClosedModSettings final
+{
+public:
+	class UPalHUDDispatchParameterBase*           Param_0;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_OnClosedModSettings;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.OnClosedKeyConflictWarning
+// 0x0001 (0x0001 - 0x0000)
+struct WBP_OptionSettings_C_OnClosedKeyConflictWarning final
+{
+public:
+	bool                                          bResult;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_OnClosedKeyConflictWarning;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.IsOpenFromTitle
+// 0x0028 (0x0028 - 0x0000)
+struct WBP_OptionSettings_C_IsOpenFromTitle final
+{
+public:
+	bool                                          bFromTitle;                                        // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPalHUDDispatchParameterBase*           CallFunc_GetParam_ReturnValue;                     // 0x0008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UBP_HUDDispatchParameter_Option_C*      K2Node_DynamicCast_AsBP_HUDDispatch_Parameter_Option; // 0x0018(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_IsOpenFromTitle;
+
+// Function WBP_OptionSettings.WBP_OptionSettings_C.IsConflictAnyKey
+// 0x0009 (0x0009 - 0x0000)
+struct WBP_OptionSettings_C_IsConflictAnyKey final
+{
+public:
+	bool                                          bConflicted;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsPS5_ReturnValue;                        // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsXB1_ReturnValue;                        // 0x0002(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsXSX_ReturnValue;                        // 0x0003(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_3;                  // 0x0007(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_BooleanOR_ReturnValue_4;                  // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_WBP_OptionSettings_C_IsConflictAnyKey;
 
 // Function WBP_OptionSettings.WBP_OptionSettings_C.ExecuteUbergraph_WBP_OptionSettings
 // 0x0640 (0x0640 - 0x0000)
@@ -260,116 +362,14 @@ public:
 };
 DUMPER7_ASSERTS_WBP_OptionSettings_C_ExecuteUbergraph_WBP_OptionSettings;
 
-// Function WBP_OptionSettings.WBP_OptionSettings_C.IsConflictAnyKey
-// 0x0009 (0x0009 - 0x0000)
-struct WBP_OptionSettings_C_IsConflictAnyKey final
-{
-public:
-	bool                                          bConflicted;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsPS5_ReturnValue;                        // 0x0001(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsXB1_ReturnValue;                        // 0x0002(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsXSX_ReturnValue;                        // 0x0003(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0004(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x0005(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x0006(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanOR_ReturnValue_3;                  // 0x0007(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_BooleanOR_ReturnValue_4;                  // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_IsConflictAnyKey;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.IsOpenFromTitle
-// 0x0028 (0x0028 - 0x0000)
-struct WBP_OptionSettings_C_IsOpenFromTitle final
-{
-public:
-	bool                                          bFromTitle;                                        // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPalHUDDispatchParameterBase*           CallFunc_GetParam_ReturnValue;                     // 0x0008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UBP_HUDDispatchParameter_Option_C*      K2Node_DynamicCast_AsBP_HUDDispatch_Parameter_Option; // 0x0018(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_IsOpenFromTitle;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.OnClosedKeyConflictWarning
+// Function WBP_OptionSettings.WBP_OptionSettings_C.ApplySettings
 // 0x0001 (0x0001 - 0x0000)
-struct WBP_OptionSettings_C_OnClosedKeyConflictWarning final
-{
-public:
-	bool                                          bResult;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_OnClosedKeyConflictWarning;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.OnClosedModSettings
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_OptionSettings_C_OnClosedModSettings final
-{
-public:
-	class UPalHUDDispatchParameterBase*           Param_0;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_OnClosedModSettings;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.OpenKeyConflictWarning
-// 0x0038 (0x0038 - 0x0000)
-struct WBP_OptionSettings_C_OpenKeyConflictWarning final
-{
-public:
-	TDelegate<void(bool bResult)>                 K2Node_CreateDelegate_OutputDelegate;              // 0x0000(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class FText                                   CallFunc_GetLocalizedTextFromHandle_Text;          // 0x0010(0x0018)()
-	struct FGuid                                  CallFunc_Dialog_ReturnValue;                       // 0x0028(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_OpenKeyConflictWarning;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.ResetInnerSettingWidgets
-// 0x0050 (0x0050 - 0x0000)
-struct WBP_OptionSettings_C_ResetInnerSettingWidgets final
-{
-public:
-	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue;              // 0x0000(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UWBP_Key_Settings_C*                    CallFunc_Create_ReturnValue;                       // 0x0008(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_1;            // 0x0010(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UWBP_Other_Settings_C*                  CallFunc_Create_ReturnValue_1;                     // 0x0018(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_2;            // 0x0020(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UWBP_Control_Settings_C*                CallFunc_Create_ReturnValue_2;                     // 0x0028(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_3;            // 0x0030(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UWBP_Sound_Settings_C*                  CallFunc_Create_ReturnValue_3;                     // 0x0038(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_4;            // 0x0040(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	class UWBP_Graphic_Settings_C*                CallFunc_Create_ReturnValue_4;                     // 0x0048(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_ResetInnerSettingWidgets;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.ResetScroll
-// 0x0008 (0x0008 - 0x0000)
-struct WBP_OptionSettings_C_ResetScroll final
-{
-public:
-	class UScrollBox*                             CallFunc_GetScrollBox_ScrollBox;                   // 0x0000(0x0008)(ZeroConstructor, InstancedReference, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_ResetScroll;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.Set Tab Action
-// 0x002C (0x002C - 0x0000)
-struct WBP_OptionSettings_C_Set_Tab_Action final
-{
-public:
-	bool                                          Bind;                                              // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1[0x3];                                        // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x0004(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x0014(0x0010)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-	struct FPalUIActionBindData                   CallFunc_RegisterActionBinding_ReturnValue;        // 0x0024(0x0004)(NoDestructor)
-	struct FPalUIActionBindData                   CallFunc_RegisterActionBinding_ReturnValue_1;      // 0x0028(0x0004)(NoDestructor)
-};
-DUMPER7_ASSERTS_WBP_OptionSettings_C_Set_Tab_Action;
-
-// Function WBP_OptionSettings.WBP_OptionSettings_C.SetDefault
-// 0x0001 (0x0001 - 0x0000)
-struct WBP_OptionSettings_C_SetDefault final
+struct WBP_OptionSettings_C_ApplySettings final
 {
 public:
 	bool                                          Confirmed;                                         // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_WBP_OptionSettings_C_SetDefault;
+DUMPER7_ASSERTS_WBP_OptionSettings_C_ApplySettings;
 
 // Function WBP_OptionSettings.WBP_OptionSettings_C.SwitchTabTo
 // 0x0004 (0x0004 - 0x0000)

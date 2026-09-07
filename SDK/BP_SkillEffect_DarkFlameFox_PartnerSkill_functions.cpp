@@ -182,27 +182,6 @@ void ABP_SkillEffect_DarkFlameFox_PartnerSkill_C::GetCollision(class UPrimitiveC
 }
 
 
-// Function BP_SkillEffect_DarkFlameFox_PartnerSkill.BP_SkillEffect_DarkFlameFox_PartnerSkill_C.GetElement
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// EPalElementType*                        Element                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void ABP_SkillEffect_DarkFlameFox_PartnerSkill_C::GetElement(EPalElementType* Element)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_SkillEffect_DarkFlameFox_PartnerSkill_C", "GetElement");
-
-	Params::BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetElement Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (Element != nullptr)
-		*Element = Parms.Element;
-}
-
-
 // Function BP_SkillEffect_DarkFlameFox_PartnerSkill.BP_SkillEffect_DarkFlameFox_PartnerSkill_C.GetRootLocationZ
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -224,6 +203,27 @@ void ABP_SkillEffect_DarkFlameFox_PartnerSkill_C::GetRootLocationZ(class APalCha
 
 	if (LocationZ != nullptr)
 		*LocationZ = Parms.LocationZ;
+}
+
+
+// Function BP_SkillEffect_DarkFlameFox_PartnerSkill.BP_SkillEffect_DarkFlameFox_PartnerSkill_C.GetElement
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// EPalElementType*                        Element                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_SkillEffect_DarkFlameFox_PartnerSkill_C::GetElement(EPalElementType* Element)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_SkillEffect_DarkFlameFox_PartnerSkill_C", "GetElement");
+
+	Params::BP_SkillEffect_DarkFlameFox_PartnerSkill_C_GetElement Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Element != nullptr)
+		*Element = Parms.Element;
 }
 
 

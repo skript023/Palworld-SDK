@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "E_PalStorageSearchSettingWindowType_structs.hpp"
 #include "Pal_classes.hpp"
+#include "E_PalStorageSearchSettingWindowType_structs.hpp"
 
 
 namespace SDK

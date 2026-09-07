@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "E_PalUIStatusDIsplayParameter_structs.hpp"
 #include "UMG_structs.hpp"
 #include "UMG_classes.hpp"
 #include "Pal_structs.hpp"
+#include "E_PalUIStatusDIsplayParameter_structs.hpp"
 
 
 namespace SDK
@@ -60,33 +60,33 @@ public:
 	struct FDataTableRowHandle                    AwakeningEffectMsgID;                              // 0x03D8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor)
 
 public:
-	void ChooseAwakeningEffectValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue);
-	void ChooseBaseParameterValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue);
-	void ChooseBuffedParameterValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue);
-	void ChooseFriendShipEffectValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue);
-	void ConvertUIDisplayParameterToFoodEffectType(E_PalUIStatusDIsplayParameter displayParameter, EPalFoodStatusEffectType* FoodEffect);
-	void ConvertUIDisplayParameterToPassiveEffectType(E_PalUIStatusDIsplayParameter displayParameter, EPalPassiveSkillEffectType* EffectType);
-	void DisplayCommonInfo(const class FText& Title, const class FText& Info, const class FText& SubInfo);
-	void DisplaySkillInfo(bool ShowChangeWazaKeyGuide, bool ShowRemoveWazaKeyGuide, EPalWazaID WazaID);
-	void DisplayStatusInfo(const class FText& Title, const class FText& Desc, class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter StatusType, bool IsPlayer);
-	void FormatAndCalcuratePlayerEquipmentEffect(E_PalUIStatusDIsplayParameter Status, bool IsPlayer, class FText* FormatText, int32* EquipmentEffectValue);
-	void GetPlayerPassiveMaxHP(class APalPlayerCharacter* Player, int32* PassiveHP);
-	void Make_Weapon_Effect_Text(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* OutText);
-	void MakeAwakeningEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
-	void MakeBaseCampEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
-	void MakeFoodEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
-	void MakeFriendshipRateText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
-	void MakeHungerEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
-	void MakeLabResearchEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
-	void MakePartnerSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
-	void MakePassiveSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, bool bIsPlayer, class FText* Text);
-	void MakePlayerEquipPassiveEffectText(class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter DisplayParameterType, bool IsPlayer, class FText* Text);
-	void MakeSickEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
 	void MakeSoulEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakeSickEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakePlayerEquipPassiveEffectText(class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter DisplayParameterType, bool IsPlayer, class FText* Text);
+	void MakePassiveSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, bool bIsPlayer, class FText* Text);
+	void MakePartnerSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakeLabResearchEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakeHungerEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakeFriendshipRateText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakeFoodEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakeBaseCampEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void MakeAwakeningEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text);
+	void Make_Weapon_Effect_Text(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* OutText);
+	void GetPlayerPassiveMaxHP(class APalPlayerCharacter* Player, int32* PassiveHP);
+	void FormatAndCalcuratePlayerEquipmentEffect(E_PalUIStatusDIsplayParameter Status, bool IsPlayer, class FText* FormatText, int32* EquipmentEffectValue);
+	void DisplayStatusInfo(const class FText& Title, const class FText& Desc, class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter StatusType, bool IsPlayer);
+	void DisplaySkillInfo(bool ShowChangeWazaKeyGuide, bool ShowRemoveWazaKeyGuide, EPalWazaID WazaID);
+	void DisplayCommonInfo(const class FText& Title, const class FText& Info, const class FText& SubInfo);
+	void ConvertUIDisplayParameterToPassiveEffectType(E_PalUIStatusDIsplayParameter DisplayParameter, EPalPassiveSkillEffectType* EffectType);
+	void ConvertUIDisplayParameterToFoodEffectType(E_PalUIStatusDIsplayParameter DisplayParameter, EPalFoodStatusEffectType* FoodEffect);
+	void ChooseFriendShipEffectValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue);
+	void ChooseBuffedParameterValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue);
+	void ChooseBaseParameterValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue);
+	void ChooseAwakeningEffectValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue);
 
-	void FormatItemWeightText(const class FText& Name_0, double PassiveBuffed, class FText* FormatText) const;
-	void FormatParameterAddiveEffectText(const class FText& Name_0, double Value, class FText* FormatText) const;
 	void FormatParameterEffectRateText(const class FText& Name_0, double EffectRate, class FText* FormatText) const;
+	void FormatParameterAddiveEffectText(const class FText& Name_0, double Value, class FText* FormatText) const;
+	void FormatItemWeightText(const class FText& Name_0, double PassiveBuffed, class FText* FormatText) const;
 
 public:
 	static class UClass* StaticClass()

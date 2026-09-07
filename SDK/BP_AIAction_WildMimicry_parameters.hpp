@@ -45,24 +45,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_WildMimicry_C_ActionPause;
 
-// Function BP_AIAction_WildMimicry.BP_AIAction_WildMimicry_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_WildMimicry_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_WildMimicry_C_ActionResume;
-
-// Function BP_AIAction_WildMimicry.BP_AIAction_WildMimicry_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_WildMimicry_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_WildMimicry_C_ActionStart;
-
 // Function BP_AIAction_WildMimicry.BP_AIAction_WildMimicry_C.DelaySetAction
 // 0x0050 (0x0050 - 0x0000)
 struct BP_AIAction_WildMimicry_C_DelaySetAction final
@@ -93,6 +75,24 @@ public:
 	class UPalAIActionBase*                       CallFunc_SetActionClassParameter_ReturnValue;      // 0x00A0(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_WildMimicry_C_ExecuteUbergraph_BP_AIAction_WildMimicry;
+
+// Function BP_AIAction_WildMimicry.BP_AIAction_WildMimicry_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_WildMimicry_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_WildMimicry_C_ActionResume;
+
+// Function BP_AIAction_WildMimicry.BP_AIAction_WildMimicry_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_WildMimicry_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_WildMimicry_C_ActionStart;
 
 // Function BP_AIAction_WildMimicry.BP_AIAction_WildMimicry_C.Fun_Damage_AIResponse
 // 0x00F0 (0x00F0 - 0x0000)

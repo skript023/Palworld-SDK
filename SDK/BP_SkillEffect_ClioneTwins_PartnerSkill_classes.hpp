@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "BP_SkillEffect_PlayerElementStepAttackBase_classes.hpp"
 #include "Pal_structs.hpp"
+#include "BP_SkillEffect_PlayerElementStepAttackBase_classes.hpp"
 
 
 namespace SDK

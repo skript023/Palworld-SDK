@@ -60,6 +60,20 @@ void UBP_OtomoPalHolderComponentForNPC_C::ExecuteUbergraph_BP_OtomoPalHolderComp
 }
 
 
+// Function BP_OtomoPalHolderComponentForNPC.BP_OtomoPalHolderComponentForNPC_C.ReceiveBeginPlay
+// (Event, Public, BlueprintEvent)
+
+void UBP_OtomoPalHolderComponentForNPC_C::ReceiveBeginPlay()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("BP_OtomoPalHolderComponentForNPC_C", "ReceiveBeginPlay");
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function BP_OtomoPalHolderComponentForNPC.BP_OtomoPalHolderComponentForNPC_C.GetAIClass
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
@@ -78,20 +92,6 @@ void UBP_OtomoPalHolderComponentForNPC_C::GetAIClass(class UClass** Class_0)
 
 	if (Class_0 != nullptr)
 		*Class_0 = Parms.Class_0;
-}
-
-
-// Function BP_OtomoPalHolderComponentForNPC.BP_OtomoPalHolderComponentForNPC_C.ReceiveBeginPlay
-// (Event, Public, BlueprintEvent)
-
-void UBP_OtomoPalHolderComponentForNPC_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_OtomoPalHolderComponentForNPC_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 }

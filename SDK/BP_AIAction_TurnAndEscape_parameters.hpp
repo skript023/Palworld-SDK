@@ -17,24 +17,6 @@
 namespace SDK::Params
 {
 
-// Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_TurnAndEscape_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_ActionResume;
-
-// Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_TurnAndEscape_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_ActionStart;
-
 // Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_TurnAndEscape_C_ActionTick final
@@ -93,15 +75,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_ExecuteUbergraph_BP_AIAction_TurnAndEscape;
 
-// Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.OnSquadMemberDeadEvent
-// 0x0050 (0x0050 - 0x0000)
-struct BP_AIAction_TurnAndEscape_C_OnSquadMemberDeadEvent final
-{
-public:
-	struct FPalDeadInfo                           DeadInbfo;                                         // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_OnSquadMemberDeadEvent;
-
 // Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.Setup
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_TurnAndEscape_C_Setup final
@@ -111,6 +84,33 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_Setup;
+
+// Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_TurnAndEscape_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_ActionResume;
+
+// Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_TurnAndEscape_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_ActionStart;
+
+// Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.OnSquadMemberDeadEvent
+// 0x0050 (0x0050 - 0x0000)
+struct BP_AIAction_TurnAndEscape_C_OnSquadMemberDeadEvent final
+{
+public:
+	struct FPalDeadInfo                           DeadInbfo;                                         // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+};
+DUMPER7_ASSERTS_BP_AIAction_TurnAndEscape_C_OnSquadMemberDeadEvent;
 
 // Function BP_AIAction_TurnAndEscape.BP_AIAction_TurnAndEscape_C.SoundEvent
 // 0x0018 (0x0018 - 0x0000)

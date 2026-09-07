@@ -195,15 +195,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_ActionGeneralAttackFarBase_C_OnLoaded_8D503426441FF5C878F58A8373F67BE7;
 
-// Function BP_ActionGeneralAttackFarBase.BP_ActionGeneralAttackFarBase_C.OnSpawnEffect
-// 0x0008 (0x0008 - 0x0000)
-struct BP_ActionGeneralAttackFarBase_C_OnSpawnEffect final
-{
-public:
-	class APalSkillEffectBase*                    Effect_0;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ActionGeneralAttackFarBase_C_OnSpawnEffect;
-
 // Function BP_ActionGeneralAttackFarBase.BP_ActionGeneralAttackFarBase_C.RestorePalPitch
 // 0x0030 (0x0030 - 0x0000)
 struct BP_ActionGeneralAttackFarBase_C_RestorePalPitch final
@@ -331,15 +322,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_ActionGeneralAttackFarBase_C_SetPredictedTarget;
 
-// Function BP_ActionGeneralAttackFarBase.BP_ActionGeneralAttackFarBase_C.TickAction
-// 0x0004 (0x0004 - 0x0000)
-struct BP_ActionGeneralAttackFarBase_C_TickAction final
-{
-public:
-	float                                         DeltaTime;                                         // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_ActionGeneralAttackFarBase_C_TickAction;
-
 // Function BP_ActionGeneralAttackFarBase.BP_ActionGeneralAttackFarBase_C.UpdatePalYawAndPitchToTarget
 // 0x0170 (0x0170 - 0x0000)
 struct BP_ActionGeneralAttackFarBase_C_UpdatePalYawAndPitchToTarget final
@@ -458,6 +440,24 @@ public:
 	float                                         CallFunc_MakeRotator_Yaw_ImplicitCast;             // 0x00C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_ActionGeneralAttackFarBase_C_UpdateRiddenPalYawToTarget;
+
+// Function BP_ActionGeneralAttackFarBase.BP_ActionGeneralAttackFarBase_C.OnSpawnEffect
+// 0x0008 (0x0008 - 0x0000)
+struct BP_ActionGeneralAttackFarBase_C_OnSpawnEffect final
+{
+public:
+	class APalSkillEffectBase*                    Effect_0;                                          // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_ActionGeneralAttackFarBase_C_OnSpawnEffect;
+
+// Function BP_ActionGeneralAttackFarBase.BP_ActionGeneralAttackFarBase_C.TickAction
+// 0x0004 (0x0004 - 0x0000)
+struct BP_ActionGeneralAttackFarBase_C_TickAction final
+{
+public:
+	float                                         DeltaTime;                                         // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_ActionGeneralAttackFarBase_C_TickAction;
 
 }
 

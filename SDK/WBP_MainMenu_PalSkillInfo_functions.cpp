@@ -17,332 +17,106 @@
 namespace SDK
 {
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseAwakeningEffectValue
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeSoulEffectText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// E_PalUIStatusDIsplayParameter           displayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32*                                  FriendshipValue                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FText*                            Text                                                   (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::ChooseAwakeningEffectValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue)
+void UWBP_MainMenu_PalSkillInfo_C::MakeSoulEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseAwakeningEffectValue");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeSoulEffectText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_ChooseAwakeningEffectValue Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_MakeSoulEffectText Parms{};
 
-	Parms.displayParameter = displayParameter;
+	Parms.DisplayParameterType = DisplayParameterType;
 	Parms.IndividualParameter = IndividualParameter;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (FriendshipValue != nullptr)
-		*FriendshipValue = Parms.FriendshipValue;
+	if (Text != nullptr)
+		*Text = std::move(Parms.Text);
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseBaseParameterValue
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           displayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32*                                  StatusValue                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillInfo_C::ChooseBaseParameterValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseBaseParameterValue");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_ChooseBaseParameterValue Parms{};
-
-	Parms.displayParameter = displayParameter;
-	Parms.IndividualParameter = IndividualParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (StatusValue != nullptr)
-		*StatusValue = Parms.StatusValue;
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseBuffedParameterValue
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeSickEffectText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// E_PalUIStatusDIsplayParameter           displayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32*                                  StatusValue                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FText*                            Text                                                   (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::ChooseBuffedParameterValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue)
+void UWBP_MainMenu_PalSkillInfo_C::MakeSickEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseBuffedParameterValue");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeSickEffectText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_ChooseBuffedParameterValue Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_MakeSickEffectText Parms{};
 
-	Parms.displayParameter = displayParameter;
+	Parms.DisplayParameterType = DisplayParameterType;
 	Parms.IndividualParameter = IndividualParameter;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (StatusValue != nullptr)
-		*StatusValue = Parms.StatusValue;
+	if (Text != nullptr)
+		*Text = std::move(Parms.Text);
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseFriendShipEffectValue
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakePlayerEquipPassiveEffectText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// E_PalUIStatusDIsplayParameter           displayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32*                                  FriendshipValue                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillInfo_C::ChooseFriendShipEffectValue(E_PalUIStatusDIsplayParameter displayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseFriendShipEffectValue");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_ChooseFriendShipEffectValue Parms{};
-
-	Parms.displayParameter = displayParameter;
-	Parms.IndividualParameter = IndividualParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (FriendshipValue != nullptr)
-		*FriendshipValue = Parms.FriendshipValue;
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ConvertUIDisplayParameterToFoodEffectType
-// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           displayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPalFoodStatusEffectType*               FoodEffect                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillInfo_C::ConvertUIDisplayParameterToFoodEffectType(E_PalUIStatusDIsplayParameter displayParameter, EPalFoodStatusEffectType* FoodEffect)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ConvertUIDisplayParameterToFoodEffectType");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_ConvertUIDisplayParameterToFoodEffectType Parms{};
-
-	Parms.displayParameter = displayParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (FoodEffect != nullptr)
-		*FoodEffect = Parms.FoodEffect;
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ConvertUIDisplayParameterToPassiveEffectType
-// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           displayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPalPassiveSkillEffectType*             EffectType                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillInfo_C::ConvertUIDisplayParameterToPassiveEffectType(E_PalUIStatusDIsplayParameter displayParameter, EPalPassiveSkillEffectType* EffectType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ConvertUIDisplayParameterToPassiveEffectType");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_ConvertUIDisplayParameterToPassiveEffectType Parms{};
-
-	Parms.displayParameter = displayParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (EffectType != nullptr)
-		*EffectType = Parms.EffectType;
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.DisplayCommonInfo
-// (Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      Title                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      Info                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      SubInfo                                                (BlueprintVisible, BlueprintReadOnly, Parm)
-
-void UWBP_MainMenu_PalSkillInfo_C::DisplayCommonInfo(const class FText& Title, const class FText& Info, const class FText& SubInfo)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "DisplayCommonInfo");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_DisplayCommonInfo Parms{};
-
-	Parms.Title = std::move(Title);
-	Parms.Info = std::move(Info);
-	Parms.SubInfo = std::move(SubInfo);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.DisplaySkillInfo
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// bool                                    ShowChangeWazaKeyGuide                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    ShowRemoveWazaKeyGuide                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// EPalWazaID                              WazaID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillInfo_C::DisplaySkillInfo(bool ShowChangeWazaKeyGuide, bool ShowRemoveWazaKeyGuide, EPalWazaID WazaID)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "DisplaySkillInfo");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_DisplaySkillInfo Parms{};
-
-	Parms.ShowChangeWazaKeyGuide = ShowChangeWazaKeyGuide;
-	Parms.ShowRemoveWazaKeyGuide = ShowRemoveWazaKeyGuide;
-	Parms.WazaID = WazaID;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.DisplayStatusInfo
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      Title                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
-// const class FText&                      Desc                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
 // class UPalIndividualCharacterParameter* individualParam                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// E_PalUIStatusDIsplayParameter           StatusType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    IsPlayer                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FText*                            Text                                                   (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::DisplayStatusInfo(const class FText& Title, const class FText& Desc, class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter StatusType, bool IsPlayer)
+void UWBP_MainMenu_PalSkillInfo_C::MakePlayerEquipPassiveEffectText(class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter DisplayParameterType, bool IsPlayer, class FText* Text)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "DisplayStatusInfo");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakePlayerEquipPassiveEffectText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_DisplayStatusInfo Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_MakePlayerEquipPassiveEffectText Parms{};
 
-	Parms.Title = std::move(Title);
-	Parms.Desc = std::move(Desc);
 	Parms.individualParam = individualParam;
-	Parms.StatusType = StatusType;
-	Parms.IsPlayer = IsPlayer;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.FormatAndCalcuratePlayerEquipmentEffect
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           Status                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// bool                                    IsPlayer                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FText*                            FormatText                                             (Parm, OutParm)
-// int32*                                  EquipmentEffectValue                                   (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillInfo_C::FormatAndCalcuratePlayerEquipmentEffect(E_PalUIStatusDIsplayParameter Status, bool IsPlayer, class FText* FormatText, int32* EquipmentEffectValue)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "FormatAndCalcuratePlayerEquipmentEffect");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_FormatAndCalcuratePlayerEquipmentEffect Parms{};
-
-	Parms.Status = Status;
+	Parms.DisplayParameterType = DisplayParameterType;
 	Parms.IsPlayer = IsPlayer;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (FormatText != nullptr)
-		*FormatText = std::move(Parms.FormatText);
-
-	if (EquipmentEffectValue != nullptr)
-		*EquipmentEffectValue = Parms.EquipmentEffectValue;
+	if (Text != nullptr)
+		*Text = std::move(Parms.Text);
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.GetPlayerPassiveMaxHP
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// class APalPlayerCharacter*              Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// int32*                                  PassiveHP                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void UWBP_MainMenu_PalSkillInfo_C::GetPlayerPassiveMaxHP(class APalPlayerCharacter* Player, int32* PassiveHP)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "GetPlayerPassiveMaxHP");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_GetPlayerPassiveMaxHP Parms{};
-
-	Parms.Player = Player;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (PassiveHP != nullptr)
-		*PassiveHP = Parms.PassiveHP;
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.Make Weapon Effect Text
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakePassiveSkillEffectText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class FText*                            OutText                                                (Parm, OutParm)
-
-void UWBP_MainMenu_PalSkillInfo_C::Make_Weapon_Effect_Text(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* OutText)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "Make Weapon Effect Text");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_Make_Weapon_Effect_Text Parms{};
-
-	Parms.DisplayParameterType = DisplayParameterType;
-	Parms.IndividualParameter = IndividualParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (OutText != nullptr)
-		*OutText = std::move(Parms.OutText);
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeAwakeningEffectText
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FText*                            Text                                                   (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::MakeAwakeningEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+void UWBP_MainMenu_PalSkillInfo_C::MakePassiveSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, bool bIsPlayer, class FText* Text)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeAwakeningEffectText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakePassiveSkillEffectText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_MakeAwakeningEffectText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_MakePassiveSkillEffectText Parms{};
 
 	Parms.DisplayParameterType = DisplayParameterType;
 	Parms.IndividualParameter = IndividualParameter;
+	Parms.bIsPlayer = bIsPlayer;
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -351,99 +125,21 @@ void UWBP_MainMenu_PalSkillInfo_C::MakeAwakeningEffectText(E_PalUIStatusDIsplayP
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeBaseCampEffectText
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakePartnerSkillEffectText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class FText*                            Text                                                   (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::MakeBaseCampEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+void UWBP_MainMenu_PalSkillInfo_C::MakePartnerSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeBaseCampEffectText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakePartnerSkillEffectText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_MakeBaseCampEffectText Parms{};
-
-	Parms.DisplayParameterType = DisplayParameterType;
-	Parms.IndividualParameter = IndividualParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (Text != nullptr)
-		*Text = std::move(Parms.Text);
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeFoodEffectText
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class FText*                            Text                                                   (Parm, OutParm)
-
-void UWBP_MainMenu_PalSkillInfo_C::MakeFoodEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeFoodEffectText");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_MakeFoodEffectText Parms{};
-
-	Parms.DisplayParameterType = DisplayParameterType;
-	Parms.IndividualParameter = IndividualParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (Text != nullptr)
-		*Text = std::move(Parms.Text);
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeFriendshipRateText
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class FText*                            Text                                                   (Parm, OutParm)
-
-void UWBP_MainMenu_PalSkillInfo_C::MakeFriendshipRateText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeFriendshipRateText");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_MakeFriendshipRateText Parms{};
-
-	Parms.DisplayParameterType = DisplayParameterType;
-	Parms.IndividualParameter = IndividualParameter;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (Text != nullptr)
-		*Text = std::move(Parms.Text);
-}
-
-
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeHungerEffectText
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class FText*                            Text                                                   (Parm, OutParm)
-
-void UWBP_MainMenu_PalSkillInfo_C::MakeHungerEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeHungerEffectText");
-
-	Params::WBP_MainMenu_PalSkillInfo_C_MakeHungerEffectText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_MakePartnerSkillEffectText Parms{};
 
 	Parms.DisplayParameterType = DisplayParameterType;
 	Parms.IndividualParameter = IndividualParameter;
@@ -481,21 +177,21 @@ void UWBP_MainMenu_PalSkillInfo_C::MakeLabResearchEffectText(E_PalUIStatusDIspla
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakePartnerSkillEffectText
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeHungerEffectText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // class FText*                            Text                                                   (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::MakePartnerSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+void UWBP_MainMenu_PalSkillInfo_C::MakeHungerEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakePartnerSkillEffectText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeHungerEffectText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_MakePartnerSkillEffectText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_MakeHungerEffectText Parms{};
 
 	Parms.DisplayParameterType = DisplayParameterType;
 	Parms.IndividualParameter = IndividualParameter;
@@ -507,26 +203,24 @@ void UWBP_MainMenu_PalSkillInfo_C::MakePartnerSkillEffectText(E_PalUIStatusDIspl
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakePassiveSkillEffectText
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeFriendshipRateText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// bool                                    bIsPlayer                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FText*                            Text                                                   (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::MakePassiveSkillEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, bool bIsPlayer, class FText* Text)
+void UWBP_MainMenu_PalSkillInfo_C::MakeFriendshipRateText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakePassiveSkillEffectText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeFriendshipRateText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_MakePassiveSkillEffectText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_MakeFriendshipRateText Parms{};
 
 	Parms.DisplayParameterType = DisplayParameterType;
 	Parms.IndividualParameter = IndividualParameter;
-	Parms.bIsPlayer = bIsPlayer;
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -535,104 +229,410 @@ void UWBP_MainMenu_PalSkillInfo_C::MakePassiveSkillEffectText(E_PalUIStatusDIspl
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakePlayerEquipPassiveEffectText
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeFoodEffectText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// class UPalIndividualCharacterParameter* individualParam                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 // E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class FText*                            Text                                                   (Parm, OutParm)
+
+void UWBP_MainMenu_PalSkillInfo_C::MakeFoodEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeFoodEffectText");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_MakeFoodEffectText Parms{};
+
+	Parms.DisplayParameterType = DisplayParameterType;
+	Parms.IndividualParameter = IndividualParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Text != nullptr)
+		*Text = std::move(Parms.Text);
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeBaseCampEffectText
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class FText*                            Text                                                   (Parm, OutParm)
+
+void UWBP_MainMenu_PalSkillInfo_C::MakeBaseCampEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeBaseCampEffectText");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_MakeBaseCampEffectText Parms{};
+
+	Parms.DisplayParameterType = DisplayParameterType;
+	Parms.IndividualParameter = IndividualParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Text != nullptr)
+		*Text = std::move(Parms.Text);
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeAwakeningEffectText
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class FText*                            Text                                                   (Parm, OutParm)
+
+void UWBP_MainMenu_PalSkillInfo_C::MakeAwakeningEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeAwakeningEffectText");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_MakeAwakeningEffectText Parms{};
+
+	Parms.DisplayParameterType = DisplayParameterType;
+	Parms.IndividualParameter = IndividualParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (Text != nullptr)
+		*Text = std::move(Parms.Text);
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.Make Weapon Effect Text
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// class FText*                            OutText                                                (Parm, OutParm)
+
+void UWBP_MainMenu_PalSkillInfo_C::Make_Weapon_Effect_Text(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* OutText)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "Make Weapon Effect Text");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_Make_Weapon_Effect_Text Parms{};
+
+	Parms.DisplayParameterType = DisplayParameterType;
+	Parms.IndividualParameter = IndividualParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutText != nullptr)
+		*OutText = std::move(Parms.OutText);
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.GetPlayerPassiveMaxHP
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// class APalPlayerCharacter*              Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32*                                  PassiveHP                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillInfo_C::GetPlayerPassiveMaxHP(class APalPlayerCharacter* Player, int32* PassiveHP)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "GetPlayerPassiveMaxHP");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_GetPlayerPassiveMaxHP Parms{};
+
+	Parms.Player = Player;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (PassiveHP != nullptr)
+		*PassiveHP = Parms.PassiveHP;
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.FormatAndCalcuratePlayerEquipmentEffect
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           Status                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    IsPlayer                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FText*                            Text                                                   (Parm, OutParm)
+// class FText*                            FormatText                                             (Parm, OutParm)
+// int32*                                  EquipmentEffectValue                                   (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_MainMenu_PalSkillInfo_C::MakePlayerEquipPassiveEffectText(class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter DisplayParameterType, bool IsPlayer, class FText* Text)
+void UWBP_MainMenu_PalSkillInfo_C::FormatAndCalcuratePlayerEquipmentEffect(E_PalUIStatusDIsplayParameter Status, bool IsPlayer, class FText* FormatText, int32* EquipmentEffectValue)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakePlayerEquipPassiveEffectText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "FormatAndCalcuratePlayerEquipmentEffect");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_MakePlayerEquipPassiveEffectText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_FormatAndCalcuratePlayerEquipmentEffect Parms{};
 
-	Parms.individualParam = individualParam;
-	Parms.DisplayParameterType = DisplayParameterType;
+	Parms.Status = Status;
 	Parms.IsPlayer = IsPlayer;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (Text != nullptr)
-		*Text = std::move(Parms.Text);
+	if (FormatText != nullptr)
+		*FormatText = std::move(Parms.FormatText);
+
+	if (EquipmentEffectValue != nullptr)
+		*EquipmentEffectValue = Parms.EquipmentEffectValue;
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeSickEffectText
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.DisplayStatusInfo
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class FText*                            Text                                                   (Parm, OutParm)
+// const class FText&                      Title                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      Desc                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
+// class UPalIndividualCharacterParameter* individualParam                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// E_PalUIStatusDIsplayParameter           StatusType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    IsPlayer                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_MainMenu_PalSkillInfo_C::MakeSickEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+void UWBP_MainMenu_PalSkillInfo_C::DisplayStatusInfo(const class FText& Title, const class FText& Desc, class UPalIndividualCharacterParameter* individualParam, E_PalUIStatusDIsplayParameter StatusType, bool IsPlayer)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeSickEffectText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "DisplayStatusInfo");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_MakeSickEffectText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_DisplayStatusInfo Parms{};
 
-	Parms.DisplayParameterType = DisplayParameterType;
-	Parms.IndividualParameter = IndividualParameter;
+	Parms.Title = std::move(Title);
+	Parms.Desc = std::move(Desc);
+	Parms.individualParam = individualParam;
+	Parms.StatusType = StatusType;
+	Parms.IsPlayer = IsPlayer;
 
 	UObject::ProcessEvent(Func, &Parms);
-
-	if (Text != nullptr)
-		*Text = std::move(Parms.Text);
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.MakeSoulEffectText
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.DisplaySkillInfo
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// E_PalUIStatusDIsplayParameter           DisplayParameterType                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-// class FText*                            Text                                                   (Parm, OutParm)
+// bool                                    ShowChangeWazaKeyGuide                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// bool                                    ShowRemoveWazaKeyGuide                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPalWazaID                              WazaID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void UWBP_MainMenu_PalSkillInfo_C::MakeSoulEffectText(E_PalUIStatusDIsplayParameter DisplayParameterType, class UPalIndividualCharacterParameter* IndividualParameter, class FText* Text)
+void UWBP_MainMenu_PalSkillInfo_C::DisplaySkillInfo(bool ShowChangeWazaKeyGuide, bool ShowRemoveWazaKeyGuide, EPalWazaID WazaID)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "MakeSoulEffectText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "DisplaySkillInfo");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_MakeSoulEffectText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_DisplaySkillInfo Parms{};
 
-	Parms.DisplayParameterType = DisplayParameterType;
+	Parms.ShowChangeWazaKeyGuide = ShowChangeWazaKeyGuide;
+	Parms.ShowRemoveWazaKeyGuide = ShowRemoveWazaKeyGuide;
+	Parms.WazaID = WazaID;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.DisplayCommonInfo
+// (Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      Title                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      Info                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
+// const class FText&                      SubInfo                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+
+void UWBP_MainMenu_PalSkillInfo_C::DisplayCommonInfo(const class FText& Title, const class FText& Info, const class FText& SubInfo)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "DisplayCommonInfo");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_DisplayCommonInfo Parms{};
+
+	Parms.Title = std::move(Title);
+	Parms.Info = std::move(Info);
+	Parms.SubInfo = std::move(SubInfo);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ConvertUIDisplayParameterToPassiveEffectType
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPalPassiveSkillEffectType*             EffectType                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillInfo_C::ConvertUIDisplayParameterToPassiveEffectType(E_PalUIStatusDIsplayParameter DisplayParameter, EPalPassiveSkillEffectType* EffectType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ConvertUIDisplayParameterToPassiveEffectType");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_ConvertUIDisplayParameterToPassiveEffectType Parms{};
+
+	Parms.DisplayParameter = DisplayParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (EffectType != nullptr)
+		*EffectType = Parms.EffectType;
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ConvertUIDisplayParameterToFoodEffectType
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// EPalFoodStatusEffectType*               FoodEffect                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillInfo_C::ConvertUIDisplayParameterToFoodEffectType(E_PalUIStatusDIsplayParameter DisplayParameter, EPalFoodStatusEffectType* FoodEffect)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ConvertUIDisplayParameterToFoodEffectType");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_ConvertUIDisplayParameterToFoodEffectType Parms{};
+
+	Parms.DisplayParameter = DisplayParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (FoodEffect != nullptr)
+		*FoodEffect = Parms.FoodEffect;
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseFriendShipEffectValue
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32*                                  FriendshipValue                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillInfo_C::ChooseFriendShipEffectValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseFriendShipEffectValue");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_ChooseFriendShipEffectValue Parms{};
+
+	Parms.DisplayParameter = DisplayParameter;
 	Parms.IndividualParameter = IndividualParameter;
 
 	UObject::ProcessEvent(Func, &Parms);
 
-	if (Text != nullptr)
-		*Text = std::move(Parms.Text);
+	if (FriendshipValue != nullptr)
+		*FriendshipValue = Parms.FriendshipValue;
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.FormatItemWeightText
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseBuffedParameterValue
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32*                                  StatusValue                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillInfo_C::ChooseBuffedParameterValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseBuffedParameterValue");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_ChooseBuffedParameterValue Parms{};
+
+	Parms.DisplayParameter = DisplayParameter;
+	Parms.IndividualParameter = IndividualParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (StatusValue != nullptr)
+		*StatusValue = Parms.StatusValue;
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseBaseParameterValue
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32*                                  StatusValue                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillInfo_C::ChooseBaseParameterValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* StatusValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseBaseParameterValue");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_ChooseBaseParameterValue Parms{};
+
+	Parms.DisplayParameter = DisplayParameter;
+	Parms.IndividualParameter = IndividualParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (StatusValue != nullptr)
+		*StatusValue = Parms.StatusValue;
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.ChooseAwakeningEffectValue
+// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// E_PalUIStatusDIsplayParameter           DisplayParameter                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UPalIndividualCharacterParameter* IndividualParameter                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+// int32*                                  FriendshipValue                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void UWBP_MainMenu_PalSkillInfo_C::ChooseAwakeningEffectValue(E_PalUIStatusDIsplayParameter DisplayParameter, class UPalIndividualCharacterParameter* IndividualParameter, int32* FriendshipValue)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "ChooseAwakeningEffectValue");
+
+	Params::WBP_MainMenu_PalSkillInfo_C_ChooseAwakeningEffectValue Parms{};
+
+	Parms.DisplayParameter = DisplayParameter;
+	Parms.IndividualParameter = IndividualParameter;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (FriendshipValue != nullptr)
+		*FriendshipValue = Parms.FriendshipValue;
+}
+
+
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.FormatParameterEffectRateText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // const class FText&                      Name_0                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-// double                                  PassiveBuffed                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  EffectRate                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FText*                            FormatText                                             (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::FormatItemWeightText(const class FText& Name_0, double PassiveBuffed, class FText* FormatText) const
+void UWBP_MainMenu_PalSkillInfo_C::FormatParameterEffectRateText(const class FText& Name_0, double EffectRate, class FText* FormatText) const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "FormatItemWeightText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "FormatParameterEffectRateText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_FormatItemWeightText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_FormatParameterEffectRateText Parms{};
 
 	Parms.Name_0 = std::move(Name_0);
-	Parms.PassiveBuffed = PassiveBuffed;
+	Parms.EffectRate = EffectRate;
 
 	UObject::ProcessEvent(Func, &Parms);
 
@@ -667,24 +667,24 @@ void UWBP_MainMenu_PalSkillInfo_C::FormatParameterAddiveEffectText(const class F
 }
 
 
-// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.FormatParameterEffectRateText
+// Function WBP_MainMenu_PalSkillInfo.WBP_MainMenu_PalSkillInfo_C.FormatItemWeightText
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // const class FText&                      Name_0                                                 (BlueprintVisible, BlueprintReadOnly, Parm)
-// double                                  EffectRate                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// double                                  PassiveBuffed                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FText*                            FormatText                                             (Parm, OutParm)
 
-void UWBP_MainMenu_PalSkillInfo_C::FormatParameterEffectRateText(const class FText& Name_0, double EffectRate, class FText* FormatText) const
+void UWBP_MainMenu_PalSkillInfo_C::FormatItemWeightText(const class FText& Name_0, double PassiveBuffed, class FText* FormatText) const
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "FormatParameterEffectRateText");
+		Func = Class->GetFunction("WBP_MainMenu_PalSkillInfo_C", "FormatItemWeightText");
 
-	Params::WBP_MainMenu_PalSkillInfo_C_FormatParameterEffectRateText Parms{};
+	Params::WBP_MainMenu_PalSkillInfo_C_FormatItemWeightText Parms{};
 
 	Parms.Name_0 = std::move(Name_0);
-	Parms.EffectRate = EffectRate;
+	Parms.PassiveBuffed = PassiveBuffed;
 
 	UObject::ProcessEvent(Func, &Parms);
 

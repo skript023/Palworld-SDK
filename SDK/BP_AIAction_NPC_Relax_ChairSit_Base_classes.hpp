@@ -18,7 +18,7 @@ namespace SDK
 
 // BlueprintGeneratedClass BP_AIAction_NPC_Relax_ChairSit_Base.BP_AIAction_NPC_Relax_ChairSit_Base_C
 // 0x0000 (0x0220 - 0x0220)
-class UBP_AIAction_NPC_Relax_ChairSit_Base_C : public UBP_AIAction_NPC_RelaxBase_C
+class UBP_AIAction_NPC_Relax_ChairSit_Base_C final : public UBP_AIAction_NPC_RelaxBase_C
 {
 public:
 	static class UClass* StaticClass()

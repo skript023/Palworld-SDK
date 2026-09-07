@@ -102529,21 +102529,21 @@ struct FVector UKismetMathLibrary::ProjectPointOnToPlane(const struct FVector& P
 }
 
 
-// Function Engine.KismetMathLibrary.ProjectVectorOntoPlane
+// Function Engine.KismetMathLibrary.ProjectVectorOnToPlane
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const struct FVector&                   V                                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const struct FVector&                   PlaneNormal                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FVector                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-struct FVector UKismetMathLibrary::ProjectVectorOntoPlane(const struct FVector& V, const struct FVector& PlaneNormal)
+struct FVector UKismetMathLibrary::ProjectVectorOnToPlane(const struct FVector& V, const struct FVector& PlaneNormal)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("KismetMathLibrary", "ProjectVectorOntoPlane");
+		Func = StaticClass()->GetFunction("KismetMathLibrary", "ProjectVectorOnToPlane");
 
-	Params::KismetMathLibrary_ProjectVectorOntoPlane Parms{};
+	Params::KismetMathLibrary_ProjectVectorOnToPlane Parms{};
 
 	Parms.V = std::move(V);
 	Parms.PlaneNormal = std::move(PlaneNormal);
@@ -104557,7 +104557,7 @@ struct FLinearColor UKismetMathLibrary::RGBLinearToHSV(const struct FLinearColor
 }
 
 
-// Function Engine.KismetMathLibrary.RGBtoHSV
+// Function Engine.KismetMathLibrary.RGBToHSV
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const struct FLinearColor&              InColor                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -104566,14 +104566,14 @@ struct FLinearColor UKismetMathLibrary::RGBLinearToHSV(const struct FLinearColor
 // float*                                  V                                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float*                                  A                                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UKismetMathLibrary::RGBtoHSV(const struct FLinearColor& InColor, float* H, float* S, float* V, float* A)
+void UKismetMathLibrary::RGBToHSV(const struct FLinearColor& InColor, float* H, float* S, float* V, float* A)
 {
 	static class UFunction* Func = nullptr;
 
 	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("KismetMathLibrary", "RGBtoHSV");
+		Func = StaticClass()->GetFunction("KismetMathLibrary", "RGBToHSV");
 
-	Params::KismetMathLibrary_RGBtoHSV Parms{};
+	Params::KismetMathLibrary_RGBToHSV Parms{};
 
 	Parms.InColor = std::move(InColor);
 

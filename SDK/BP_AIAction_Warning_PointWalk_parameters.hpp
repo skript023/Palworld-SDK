@@ -47,24 +47,6 @@ public:
 };
 DUMPER7_ASSERTS_BP_AIAction_Warning_PointWalk_C_ActionPause;
 
-// Function BP_AIAction_Warning_PointWalk.BP_AIAction_Warning_PointWalk_C.ActionResume
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Warning_PointWalk_C_ActionResume final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Warning_PointWalk_C_ActionResume;
-
-// Function BP_AIAction_Warning_PointWalk.BP_AIAction_Warning_PointWalk_C.ActionStart
-// 0x0008 (0x0008 - 0x0000)
-struct BP_AIAction_Warning_PointWalk_C_ActionStart final
-{
-public:
-	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_BP_AIAction_Warning_PointWalk_C_ActionStart;
-
 // Function BP_AIAction_Warning_PointWalk.BP_AIAction_Warning_PointWalk_C.ActionTick
 // 0x0010 (0x0010 - 0x0000)
 struct BP_AIAction_Warning_PointWalk_C_ActionTick final
@@ -224,6 +206,24 @@ public:
 	float                                         CallFunc_MoveToLocation_AcceptanceRadius_ImplicitCast; // 0x0220(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_AIAction_Warning_PointWalk_C_UpdateMoveGoal;
+
+// Function BP_AIAction_Warning_PointWalk.BP_AIAction_Warning_PointWalk_C.ActionResume
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Warning_PointWalk_C_ActionResume final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Warning_PointWalk_C_ActionResume;
+
+// Function BP_AIAction_Warning_PointWalk.BP_AIAction_Warning_PointWalk_C.ActionStart
+// 0x0008 (0x0008 - 0x0000)
+struct BP_AIAction_Warning_PointWalk_C_ActionStart final
+{
+public:
+	class APawn*                                  ControlledPawn;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_BP_AIAction_Warning_PointWalk_C_ActionStart;
 
 // Function BP_AIAction_Warning_PointWalk.BP_AIAction_Warning_PointWalk_C.SoundEvent
 // 0x0028 (0x0028 - 0x0000)

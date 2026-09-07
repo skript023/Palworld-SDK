@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "EPal_NPC_CombatMeleeState_structs.hpp"
-#include "Engine_structs.hpp"
 #include "BP_AIAction_NPC_CombatBase_classes.hpp"
+#include "Engine_structs.hpp"
+#include "EPal_NPC_CombatMeleeState_structs.hpp"
 #include "AIModule_structs.hpp"
 
 
@@ -21,7 +21,7 @@ namespace SDK
 
 // BlueprintGeneratedClass BP_AIAction_NPC_Combat_Katana.BP_AIAction_NPC_Combat_Katana_C
 // 0x0088 (0x0250 - 0x01C8)
-class UBP_AIAction_NPC_Combat_Katana_C : public UBP_AIAction_NPC_CombatBase_C
+class UBP_AIAction_NPC_Combat_Katana_C final : public UBP_AIAction_NPC_CombatBase_C
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame_BP_AIAction_NPC_Combat_Katana_C;    // 0x01C8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
